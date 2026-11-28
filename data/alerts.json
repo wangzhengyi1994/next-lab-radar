@@ -1,38 +1,49 @@
 {
-  "generatedAt": "2026-11-28T07:44:01.804Z",
+  "generatedAt": "2026-11-28T16:51:47.555Z",
   "alerts": [
     {
-      "eventId": "event-vq5lz6",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "eventId": "event-118zo7t",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-11-28T07:44:01.804Z"
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-11-28T16:51:47.555Z"
     },
     {
-      "eventId": "event-1f5rcjz",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "eventId": "event-86tf12",
+      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-11-28T07:44:01.804Z"
+      "detectedAt": "2026-11-28T16:51:47.555Z"
     },
     {
-      "eventId": "event-1ngia3z",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-h3dm1a",
+      "title": "Channel 4 executive defends Huw Edwards documentary",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-11-28T07:44:01.804Z"
+      "detectedAt": "2026-11-28T16:51:47.555Z"
+    },
+    {
+      "eventId": "event-r9083c",
+      "title": "Actor and comedian PJ Gallagher dies aged 51",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-11-28T16:51:47.555Z"
     }
   ]
 }
