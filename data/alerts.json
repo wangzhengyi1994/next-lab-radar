@@ -1,49 +1,71 @@
 {
-  "generatedAt": "2026-11-28T16:51:47.555Z",
+  "generatedAt": "2026-11-29T07:21:30.340Z",
   "alerts": [
     {
-      "eventId": "event-118zo7t",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "eventId": "event-1fo2tr2",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-11-28T16:51:47.555Z"
+      "detectedAt": "2026-11-29T07:21:30.340Z"
     },
     {
-      "eventId": "event-86tf12",
-      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
+      "eventId": "event-15ewtaj",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-11-29T07:21:30.340Z"
+    },
+    {
+      "eventId": "event-rsiq87",
+      "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-11-29T07:21:30.340Z"
+    },
+    {
+      "eventId": "event-fsshyq",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-11-28T16:51:47.555Z"
+      "detectedAt": "2026-11-29T07:21:30.340Z"
     },
     {
-      "eventId": "event-h3dm1a",
-      "title": "Channel 4 executive defends Huw Edwards documentary",
+      "eventId": "event-1a5htsy",
+      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-11-28T16:51:47.555Z"
+      "detectedAt": "2026-11-29T07:21:30.340Z"
     },
     {
-      "eventId": "event-r9083c",
-      "title": "Actor and comedian PJ Gallagher dies aged 51",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-2ebn2s",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 55,
+      "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-11-28T16:51:47.555Z"
+      "detectedAt": "2026-11-29T07:21:30.340Z"
     }
   ]
 }
