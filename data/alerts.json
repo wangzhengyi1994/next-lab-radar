@@ -1,71 +1,49 @@
 {
-  "generatedAt": "2026-11-29T07:21:30.340Z",
+  "generatedAt": "2026-11-29T16:55:43.537Z",
   "alerts": [
     {
-      "eventId": "event-1fo2tr2",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-11-29T07:21:30.340Z"
-    },
-    {
-      "eventId": "event-15ewtaj",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-11-29T07:21:30.340Z"
-    },
-    {
-      "eventId": "event-rsiq87",
-      "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-11-29T07:21:30.340Z"
-    },
-    {
-      "eventId": "event-fsshyq",
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-11-29T07:21:30.340Z"
-    },
-    {
-      "eventId": "event-1a5htsy",
-      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-11-29T07:21:30.340Z"
-    },
-    {
-      "eventId": "event-2ebn2s",
-      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "eventId": "event-16squ28",
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-11-29T16:55:43.537Z"
+    },
+    {
+      "eventId": "event-ylqaof",
+      "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-11-29T16:55:43.537Z"
+    },
+    {
+      "eventId": "event-1i5ioxq",
+      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-11-29T16:55:43.537Z"
+    },
+    {
+      "eventId": "event-1314o11",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-11-29T07:21:30.340Z"
+      "detectedAt": "2026-11-29T16:55:43.537Z"
     }
   ]
 }

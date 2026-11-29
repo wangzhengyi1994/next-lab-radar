@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-11-29T07:21:30.341Z",
-  "count": 973,
+  "fetchedAt": "2026-11-29T16:55:43.538Z",
+  "count": 994,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 127,
+    "hackernews": 129,
     "rss:bbc-top": 20,
     "rss:bbc-world": 20,
     "rss:world-breaking": 20,
-    "rss:china-society": 0,
+    "rss:china-society": 20,
     "rss:people-watch": 16,
     "rss:entertainment-watch": 20,
-    "rss:viral-watch": 20,
-    "rss:film-watch": 15,
-    "rss:consumer-watch": 4,
+    "rss:viral-watch": 10,
+    "rss:film-watch": 17,
+    "rss:consumer-watch": 3,
     "rss:openai": 20,
     "rss:anthropic": 20,
     "rss:meta-ai": 20,
@@ -61,13 +61,12 @@
     "rss:xinzhiyuan": 20,
     "rss:geekpark": 15,
     "rss:36kr": 0,
-    "rss:infoq": 10,
+    "rss:infoq": 11,
     "rss:sspai": 4,
-    "rss:ithome": 4,
+    "rss:ithome": 6,
     "arxiv": 20
   },
   "errors": {
-    "rss:china-society": "HTTP 429 Too Many Requests <- https://news.google.com/rss/search?q=%E7%A4%BE%E4%BC%9A%E7%83%AD%E7%82%B9+OR+%E7%83%AD%E6%90%9C+OR+%E8%B5%B0%E7%BA%A2+when%3A2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
     "rss:webflow": "fetch failed",
     "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
   }
