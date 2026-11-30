@@ -1,49 +1,71 @@
 {
-  "generatedAt": "2026-11-29T16:55:43.537Z",
+  "generatedAt": "2026-11-30T08:13:37.117Z",
   "alerts": [
     {
-      "eventId": "event-16squ28",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "eventId": "event-1maf7fy",
+      "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
+      "source": "HuggingFace Papers",
+      "sourceUrl": "https://huggingface.co/papers/2611.37359",
+      "channel": "ai-tech",
+      "heat": 41,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-11-30T08:13:37.117Z"
+    },
+    {
+      "eventId": "event-177krxw",
+      "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+      "source": "HuggingFace Papers",
+      "sourceUrl": "https://huggingface.co/papers/2611.35735",
+      "channel": "ai-tech",
+      "heat": 29,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-11-30T08:13:37.117Z"
+    },
+    {
+      "eventId": "event-15773jb",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 54,
+      "heat": 53,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-11-29T16:55:43.537Z"
+      "detectedAt": "2026-11-30T08:13:37.117Z"
     },
     {
-      "eventId": "event-ylqaof",
-      "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+      "eventId": "event-1c3vst0",
+      "title": "票房倒退回十年前，演员说不知道还能做什么|凤凰传奇影业|财新|蒋浩|宋佳|影视行业|票房|人工智能_新浪新闻",
+      "source": "Google News · 电影",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfN1djdGVNYVJnako2RmJKVE9LOFF6cDM3ZzAzM3hnOHE3eVJra3VnZW00Qkc2Nkhxeko5bTJqTy1NVE83Q1NveHRURS1neWRDazE3RG9ueUlMWnpkdmVseUJhdw?oc=5",
+      "channel": "society",
+      "heat": 40,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-11-30T08:13:37.117Z"
+    },
+    {
+      "eventId": "event-12vqon1",
+      "title": "“读简介觉得自己少了几点智商”，阿拉伯网友吐槽中国网文|vitaminpops|中国网文|中国剧|垃圾内容_新浪新闻",
+      "source": "Google News · 爆点",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WUldqU1RSbldJS3daZHFQMTlSMnBQSjhHeXN3cXdMdVh0T1l6b3RjUWw0cE90SDl6Z2J3NVF6SENMaHkwNC1WeW1XeGtVU1VvWEgzNm91ejdveF9vUzdrTHp1VQ?oc=5",
+      "channel": "society",
+      "heat": 39,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-11-30T08:13:37.117Z"
+    },
+    {
+      "eventId": "event-1x0il0h",
+      "title": "Hospital whistleblowers say babies ‘still at risk’ after 79 potentially preventable deaths",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-11-29T16:55:43.537Z"
-    },
-    {
-      "eventId": "event-1i5ioxq",
-      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-11-29T16:55:43.537Z"
-    },
-    {
-      "eventId": "event-1314o11",
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-11-29T16:55:43.537Z"
+      "detectedAt": "2026-11-30T08:13:37.117Z"
     }
   ]
 }
