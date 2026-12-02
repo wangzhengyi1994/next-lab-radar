@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-01T16:00:56.010Z",
+  "generatedAt": "2026-12-02T21:36:59.282Z",
   "alerts": [
     {
-      "eventId": "event-b8xif8",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-01T16:00:56.010Z"
+      "eventId": "event-1ak4ihg",
+      "title": "Measuring and mitigating agent sandbox escape with Siren",
+      "source": "Anthropic",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fZjR4dUV6eU1kNy1Ub1BpVmxfRXA2c3A5cU5rX2RZZFY3aU1WRGloYkUxZ1pqQmltVjQtTXFDYjhPLXJDbVlBYWxuTC1qQ2JJQW9OeEoyUQ?oc=5",
+      "channel": "ai-tech",
+      "heat": 41,
+      "confidence": 99,
+      "corroboration": 8,
+      "detectedAt": "2026-12-02T21:36:59.282Z"
     },
     {
-      "eventId": "event-4ni92u",
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-01T16:00:56.010Z"
-    },
-    {
-      "eventId": "event-ogypal",
-      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-01T16:00:56.010Z"
-    },
-    {
-      "eventId": "event-eggsyr",
-      "title": "小米手机汽车齐涨价｜曝iPhone18首发9GB内存",
-      "source": "Google News · 消费",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTEoxX1cwOWFJckNRdlBZY09xMWwxNEhNTzFjZy1CS0hxaWdFbjZ0VmNQcW1YWW5WcUJxMTI5bDVXb3l6aXhyTnlmcUhua1hsLVNiU0hfSllaaFZNbUgyRXJLb09tbWkwdGloX1F4V1pFODVwb25IcDhWT1VySmFHWmdxd0tBb2p3?oc=5",
-      "channel": "society",
+      "eventId": "event-1tvnpjm",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "channel": "ai-tech",
       "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-01T16:00:56.010Z"
+      "confidence": 85,
+      "corroboration": 5,
+      "detectedAt": "2026-12-02T21:36:59.282Z"
     },
     {
-      "eventId": "event-u1exk6",
-      "title": "手机汽车同一天涨价，朋友盯着GT 看了俩月，差两万得重算|小米 18 Fold|YU7 GT|涨价_新浪新闻",
-      "source": "Google News · 消费",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01Wkh0UU1HVDF3NWkxQ05oVWRlbTdSWTA0UWFmVmxhQjV2cEI5WUR2SHlfWDhjQXdEWGQ3Vm16NWQ1ZFdfdE9GeTlVU0FNTzR3ZkRodjhEMDRxWGtVV3pIbEpsbw?oc=5",
-      "channel": "society",
+      "eventId": "event-xxpmt7",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 5,
+      "detectedAt": "2026-12-02T21:36:59.282Z"
+    },
+    {
+      "eventId": "event-hbww49",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "channel": "ai-tech",
+      "heat": 36,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-02T21:36:59.282Z"
+    },
+    {
+      "eventId": "event-1fgivcz",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "source": "HuggingFace Papers",
+      "sourceUrl": "https://huggingface.co/papers/2612.02442",
+      "channel": "ai-tech",
+      "heat": 50,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-02T21:36:59.282Z"
+    },
+    {
+      "eventId": "event-12bqm21",
+      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "source": "MarkTechPost",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+      "channel": "ai-tech",
       "heat": 39,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-01T16:00:56.010Z"
-    },
-    {
-      "eventId": "event-1w4mdro",
-      "title": "Whistleblower says deaths at Aberdeen hospital are 'tip of the iceberg'",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv5y1983e09lo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-01T16:00:56.010Z"
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-02T21:36:59.282Z"
     }
   ]
 }
