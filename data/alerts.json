@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-02T21:36:59.282Z",
+  "generatedAt": "2026-12-04T01:03:24.771Z",
   "alerts": [
     {
-      "eventId": "event-1ak4ihg",
-      "title": "Measuring and mitigating agent sandbox escape with Siren",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fZjR4dUV6eU1kNy1Ub1BpVmxfRXA2c3A5cU5rX2RZZFY3aU1WRGloYkUxZ1pqQmltVjQtTXFDYjhPLXJDbVlBYWxuTC1qQ2JJQW9OeEoyUQ?oc=5",
+      "eventId": "event-1klsgmf",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "channel": "ai-tech",
-      "heat": 41,
+      "heat": 54,
       "confidence": 99,
-      "corroboration": 8,
-      "detectedAt": "2026-12-02T21:36:59.282Z"
+      "corroboration": 5,
+      "detectedAt": "2026-12-04T01:03:24.771Z"
     },
     {
-      "eventId": "event-1tvnpjm",
-      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "eventId": "event-1a5vv7c",
+      "title": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+      "source": "TLDR AI",
+      "sourceUrl": "https://tldr.tech/ai/2026-12-03",
       "channel": "ai-tech",
-      "heat": 40,
+      "heat": 38,
       "confidence": 85,
       "corroboration": 5,
-      "detectedAt": "2026-12-02T21:36:59.282Z"
+      "detectedAt": "2026-12-04T01:03:24.771Z"
     },
     {
-      "eventId": "event-xxpmt7",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "eventId": "event-k7hb8h",
+      "title": "Seeing the future with enterprise AI",
+      "source": "MIT News",
+      "sourceUrl": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
       "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 85,
-      "corroboration": 5,
-      "detectedAt": "2026-12-02T21:36:59.282Z"
+      "heat": 55,
+      "confidence": 99,
+      "corroboration": 4,
+      "detectedAt": "2026-12-04T01:03:24.771Z"
     },
     {
-      "eventId": "event-hbww49",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "source": "Google DeepMind",
-      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "eventId": "event-1jjuwoq",
+      "title": "Containing AI agents with honeytokens",
+      "source": "Anthropic",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
       "channel": "ai-tech",
-      "heat": 36,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-02T21:36:59.282Z"
+      "heat": 54,
+      "confidence": 99,
+      "corroboration": 4,
+      "detectedAt": "2026-12-04T01:03:24.771Z"
     },
     {
-      "eventId": "event-1fgivcz",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "source": "HuggingFace Papers",
-      "sourceUrl": "https://huggingface.co/papers/2612.02442",
-      "channel": "ai-tech",
-      "heat": 50,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-02T21:36:59.282Z"
+      "eventId": "event-pp26r4",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-04T01:03:24.771Z"
     },
     {
-      "eventId": "event-12bqm21",
-      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
-      "source": "MarkTechPost",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-02T21:36:59.282Z"
+      "eventId": "event-1mchlmf",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-04T01:03:24.771Z"
     }
   ]
 }
