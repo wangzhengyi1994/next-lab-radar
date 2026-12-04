@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-04T01:03:24.771Z",
+  "generatedAt": "2026-12-04T13:52:32.326Z",
   "alerts": [
     {
-      "eventId": "event-1klsgmf",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "eventId": "event-18g8za",
+      "title": "Qwen4-35B-A3B now available on AI Gateway",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
       "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 99,
-      "corroboration": 5,
-      "detectedAt": "2026-12-04T01:03:24.771Z"
+      "heat": 51,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-04T13:52:32.326Z"
     },
     {
-      "eventId": "event-1a5vv7c",
-      "title": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
-      "source": "TLDR AI",
-      "sourceUrl": "https://tldr.tech/ai/2026-12-03",
+      "eventId": "event-hpohe4",
+      "title": "Qwen4-35B-A3B",
+      "source": "Hacker News",
+      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "channel": "ai-tech",
-      "heat": 38,
-      "confidence": 85,
-      "corroboration": 5,
-      "detectedAt": "2026-12-04T01:03:24.771Z"
+      "heat": 51,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-04T13:52:32.326Z"
     },
     {
-      "eventId": "event-k7hb8h",
-      "title": "Seeing the future with enterprise AI",
-      "source": "MIT News",
-      "sourceUrl": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-      "channel": "ai-tech",
+      "eventId": "event-18ts2cq",
+      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
       "heat": 55,
-      "confidence": 99,
-      "corroboration": 4,
-      "detectedAt": "2026-12-04T01:03:24.771Z"
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-04T13:52:32.326Z"
     },
     {
-      "eventId": "event-1jjuwoq",
-      "title": "Containing AI agents with honeytokens",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
-      "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 99,
-      "corroboration": 4,
-      "detectedAt": "2026-12-04T01:03:24.771Z"
+      "eventId": "event-13mrt7",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-04T13:52:32.326Z"
     },
     {
-      "eventId": "event-pp26r4",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-1pq6nz9",
+      "title": "Equalities head warns conversion practices bill risks criminalising parents",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-04T01:03:24.771Z"
+      "detectedAt": "2026-12-04T13:52:32.326Z"
     },
     {
-      "eventId": "event-1mchlmf",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-s7mot4",
+      "title": "Britannia Hotels admits safety breaches after woman killed by falling wardrobe",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckm2mydr64zmo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 54,
+      "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-04T01:03:24.771Z"
+      "detectedAt": "2026-12-04T13:52:32.326Z"
     }
   ]
 }
