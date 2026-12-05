@@ -1,71 +1,49 @@
 {
-  "generatedAt": "2026-12-05T07:40:48.617Z",
+  "generatedAt": "2026-12-05T17:11:13.120Z",
   "alerts": [
     {
-      "eventId": "event-1f2npfj",
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-05T07:40:48.617Z"
-    },
-    {
-      "eventId": "event-y7u0h",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-05T07:40:48.617Z"
-    },
-    {
-      "eventId": "event-sxxjqm",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+      "eventId": "event-18fs31g",
+      "title": "Chinese AI developers target Google&#039;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
       "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 4,
+      "detectedAt": "2026-12-05T17:11:13.120Z"
+    },
+    {
+      "eventId": "event-6ggraz",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
       "heat": 54,
       "confidence": 96,
       "corroboration": 3,
-      "detectedAt": "2026-12-05T07:40:48.617Z"
+      "detectedAt": "2026-12-05T17:11:13.120Z"
     },
     {
-      "eventId": "event-soaptr",
-      "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
-      "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-05T07:40:48.617Z"
-    },
-    {
-      "eventId": "event-1kml17n",
-      "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
+      "eventId": "event-miwz50",
+      "title": "Jensen Huang does not recall",
       "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "channel": "ai-tech",
-      "heat": 39,
+      "heat": 40,
       "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-05T07:40:48.617Z"
+      "detectedAt": "2026-12-05T17:11:13.120Z"
     },
     {
-      "eventId": "event-ljbdo",
-      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "source": "MarkTechPost",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-05T07:40:48.617Z"
+      "eventId": "event-1g3ey98",
+      "title": "景区回应东北虎卖票视频走红 ：是动物NPC摆拍，没想到突然爆火",
+      "source": "Google News · 社会",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGZKMnEwYm95bXpfSlE0R00tWXFnUXNlZEpRanNFNjJkaGc2Q0thc2lpUjNSREVNeklPVTVtWE5GT0tlRmVJdEt4eXNWUEw2ODRvSmNrenFPY2g4dW5oaWN1MG5PMDZNWGVWaUJZd21qTmF2dHVsaGV5akF3bWc4VUtDQ1c1MkhPaGNuaVlkcw?oc=5",
+      "channel": "society",
+      "heat": 40,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-05T17:11:13.120Z"
     }
   ]
 }
