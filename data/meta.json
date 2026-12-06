@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-06T07:27:36.117Z",
-  "count": 999,
+  "fetchedAt": "2026-12-06T17:05:11.800Z",
+  "count": 998,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 126,
+    "hackernews": 129,
     "rss:bbc-top": 20,
     "rss:bbc-world": 20,
     "rss:world-breaking": 20,
@@ -62,8 +62,8 @@
     "rss:geekpark": 14,
     "rss:36kr": 0,
     "rss:infoq": 15,
-    "rss:sspai": 2,
-    "rss:ithome": 6,
+    "rss:sspai": 1,
+    "rss:ithome": 4,
     "arxiv": 20
   },
   "errors": {

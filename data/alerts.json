@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-06T07:27:36.116Z",
+  "generatedAt": "2026-12-06T17:05:11.798Z",
   "alerts": [
     {
-      "eventId": "event-14chb9i",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 85,
-      "corroboration": 5,
-      "detectedAt": "2026-12-06T07:27:36.116Z"
-    },
-    {
-      "eventId": "event-nzc3px",
-      "title": "Anthropic is not living up to its ideals",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "channel": "ai-tech",
-      "heat": 43,
-      "confidence": 85,
-      "corroboration": 5,
-      "detectedAt": "2026-12-06T07:27:36.116Z"
-    },
-    {
-      "eventId": "event-18ee0ov",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "eventId": "event-12npg34",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "source": "Latent Space",
+      "sourceUrl": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
       "channel": "ai-tech",
       "heat": 39,
-      "confidence": 85,
-      "corroboration": 5,
-      "detectedAt": "2026-12-06T07:27:36.116Z"
-    },
-    {
-      "eventId": "event-sfxkk3",
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-06T07:27:36.116Z"
-    },
-    {
-      "eventId": "event-oixr7y",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-06T07:27:36.116Z"
-    },
-    {
-      "eventId": "event-1hq95hk",
-      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
-      "source": "Latent Space",
-      "sourceUrl": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
-      "channel": "ai-tech",
-      "heat": 40,
       "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-06T07:27:36.116Z"
+      "detectedAt": "2026-12-06T17:05:11.798Z"
+    },
+    {
+      "eventId": "event-1f4zjan",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-06T17:05:11.798Z"
+    },
+    {
+      "eventId": "event-kqv8d5",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-06T17:05:11.798Z"
+    },
+    {
+      "eventId": "event-1q3ipbz",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-06T17:05:11.798Z"
+    },
+    {
+      "eventId": "event-2zu1l6",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-06T17:05:11.798Z"
+    },
+    {
+      "eventId": "event-gtqqrd",
+      "title": "Business secretary warns against laws to slow AI development",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-06T17:05:11.798Z"
     }
   ]
 }
