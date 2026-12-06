@@ -1,49 +1,71 @@
 {
-  "generatedAt": "2026-12-05T17:11:13.120Z",
+  "generatedAt": "2026-12-06T07:27:36.116Z",
   "alerts": [
     {
-      "eventId": "event-18fs31g",
-      "title": "Chinese AI developers target Google&#039;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "eventId": "event-14chb9i",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
       "channel": "ai-tech",
-      "heat": 40,
+      "heat": 52,
       "confidence": 85,
-      "corroboration": 4,
-      "detectedAt": "2026-12-05T17:11:13.120Z"
+      "corroboration": 5,
+      "detectedAt": "2026-12-06T07:27:36.116Z"
     },
     {
-      "eventId": "event-6ggraz",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "eventId": "event-nzc3px",
+      "title": "Anthropic is not living up to its ideals",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "channel": "ai-tech",
+      "heat": 43,
+      "confidence": 85,
+      "corroboration": 5,
+      "detectedAt": "2026-12-06T07:27:36.116Z"
+    },
+    {
+      "eventId": "event-18ee0ov",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 85,
+      "corroboration": 5,
+      "detectedAt": "2026-12-06T07:27:36.116Z"
+    },
+    {
+      "eventId": "event-sfxkk3",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-06T07:27:36.116Z"
+    },
+    {
+      "eventId": "event-oixr7y",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 96,
       "corroboration": 3,
-      "detectedAt": "2026-12-05T17:11:13.120Z"
+      "detectedAt": "2026-12-06T07:27:36.116Z"
     },
     {
-      "eventId": "event-miwz50",
-      "title": "Jensen Huang does not recall",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "eventId": "event-1hq95hk",
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "source": "Latent Space",
+      "sourceUrl": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
       "channel": "ai-tech",
       "heat": 40,
       "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-05T17:11:13.120Z"
-    },
-    {
-      "eventId": "event-1g3ey98",
-      "title": "景区回应东北虎卖票视频走红 ：是动物NPC摆拍，没想到突然爆火",
-      "source": "Google News · 社会",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGZKMnEwYm95bXpfSlE0R00tWXFnUXNlZEpRanNFNjJkaGc2Q0thc2lpUjNSREVNeklPVTVtWE5GT0tlRmVJdEt4eXNWUEw2ODRvSmNrenFPY2g4dW5oaWN1MG5PMDZNWGVWaUJZd21qTmF2dHVsaGV5akF3bWc4VUtDQ1c1MkhPaGNuaVlkcw?oc=5",
-      "channel": "society",
-      "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-05T17:11:13.120Z"
+      "detectedAt": "2026-12-06T07:27:36.116Z"
     }
   ]
 }
