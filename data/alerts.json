@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-06T17:05:11.798Z",
+  "generatedAt": "2026-12-07T08:02:15.181Z",
   "alerts": [
     {
-      "eventId": "event-12npg34",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "eventId": "event-qo4pf4",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "source": "Hacker News",
+      "sourceUrl": "https://twitter.com/game00dev/status/2129709935953076495",
+      "channel": "ai-tech",
+      "heat": 45,
+      "confidence": 85,
+      "corroboration": 4,
+      "detectedAt": "2026-12-07T08:02:15.181Z"
+    },
+    {
+      "eventId": "event-1nnqcty",
+      "title": "The Case for AI Systems Engineering",
       "source": "Latent Space",
-      "sourceUrl": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "sourceUrl": "https://latent.space/p/aisys/",
       "channel": "ai-tech",
       "heat": 39,
       "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-06T17:05:11.798Z"
+      "detectedAt": "2026-12-07T08:02:15.181Z"
     },
     {
-      "eventId": "event-1f4zjan",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "eventId": "event-mn540z",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-07T08:02:15.181Z"
+    },
+    {
+      "eventId": "event-1r9k0gz",
+      "title": "Zelensky warns UK that Russia 'hates you'",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-06T17:05:11.798Z"
+      "detectedAt": "2026-12-07T08:02:15.181Z"
     },
     {
-      "eventId": "event-kqv8d5",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "eventId": "event-8giaif",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-06T17:05:11.798Z"
-    },
-    {
-      "eventId": "event-1q3ipbz",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-06T17:05:11.798Z"
-    },
-    {
-      "eventId": "event-2zu1l6",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
+      "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-06T17:05:11.798Z"
+      "detectedAt": "2026-12-07T08:02:15.181Z"
     },
     {
-      "eventId": "event-gtqqrd",
-      "title": "Business secretary warns against laws to slow AI development",
+      "eventId": "event-12ezl41",
+      "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 55,
+      "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-06T17:05:11.798Z"
+      "detectedAt": "2026-12-07T08:02:15.181Z"
     }
   ]
 }
