@@ -1,71 +1,49 @@
 {
-  "generatedAt": "2026-12-07T08:02:15.181Z",
+  "generatedAt": "2026-12-07T21:50:47.892Z",
   "alerts": [
     {
-      "eventId": "event-qo4pf4",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "source": "Hacker News",
-      "sourceUrl": "https://twitter.com/game00dev/status/2129709935953076495",
+      "eventId": "event-mh1qlt",
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
       "channel": "ai-tech",
-      "heat": 45,
+      "heat": 40,
       "confidence": 85,
-      "corroboration": 4,
-      "detectedAt": "2026-12-07T08:02:15.181Z"
+      "corroboration": 5,
+      "detectedAt": "2026-12-07T21:50:47.892Z"
     },
     {
-      "eventId": "event-1nnqcty",
-      "title": "The Case for AI Systems Engineering",
-      "source": "Latent Space",
-      "sourceUrl": "https://latent.space/p/aisys/",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-07T08:02:15.181Z"
-    },
-    {
-      "eventId": "event-mn540z",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-07T08:02:15.181Z"
-    },
-    {
-      "eventId": "event-1r9k0gz",
-      "title": "Zelensky warns UK that Russia 'hates you'",
+      "eventId": "event-qq9rzw",
+      "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-07T08:02:15.181Z"
-    },
-    {
-      "eventId": "event-8giaif",
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-07T08:02:15.181Z"
+      "detectedAt": "2026-12-07T21:50:47.892Z"
     },
     {
-      "eventId": "event-12ezl41",
-      "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+      "eventId": "event-crw6kv",
+      "title": "Zelensky comes to UK with 'stark warning' on Russia",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-07T08:02:15.181Z"
+      "detectedAt": "2026-12-07T21:50:47.892Z"
+    },
+    {
+      "eventId": "event-1wf1gyd",
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-07T21:50:47.892Z"
     }
   ]
 }
