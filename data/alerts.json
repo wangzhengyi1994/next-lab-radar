@@ -1,49 +1,71 @@
 {
-  "generatedAt": "2026-12-07T21:50:47.892Z",
+  "generatedAt": "2026-12-08T10:54:04.048Z",
   "alerts": [
     {
-      "eventId": "event-mh1qlt",
-      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "eventId": "event-15s3f1x",
+      "title": "Breaking news: Humanity’s magnificent window into the universe, the Nancy Grace Roman Space Telescope, captured its very first cosmic vignettes.\n\nIt is expected to map millions of galaxies in the cosmos while also investigating the mysteries of dark matter. https://wapo.st/4jDs1eM",
+      "source": "Google News · Breaking",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeDJoS2hGYS02VjBJRkF4ZGthMDRkYkI4a1NydjRQcnctejlNcVJZcFpUS0lYMjJCdEVtREhpejEtQzJpX3pfRHNRNkJEY0FmWkJjNmxJeXZQZkV3SjFRQzIwMVJmaG4tcXIxQTAzTDAyQlpjcHgxX0pZcG5VbG5JaVRuRlM2TXBJbGF1c0pac0xDbVhod2lIQndMZ3NyMVd4TEV1emRvWGdJX3hyMW1tT0Z0dkdzNGpBd0xHbWFaTTdSMTVqZVFtdDZpNURHS1JUcWZjTENWZjUwSThm?oc=5",
+      "channel": "breaking",
+      "heat": 40,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-08T10:54:04.048Z"
+    },
+    {
+      "eventId": "event-1rmnxj",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "source": "Latent Space",
+      "sourceUrl": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
       "channel": "ai-tech",
       "heat": 40,
-      "confidence": 85,
-      "corroboration": 5,
-      "detectedAt": "2026-12-07T21:50:47.892Z"
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-08T10:54:04.048Z"
     },
     {
-      "eventId": "event-qq9rzw",
-      "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-07T21:50:47.892Z"
+      "eventId": "event-oinsq3",
+      "title": "车企智驾要收费了冲上热搜 小鹏、蔚来等多家车企回应",
+      "source": "Google News · 社会",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKVHk3Z1pnWUVEUFNMeWFJclhJWXYwdTdMY2tGeHhSY2tvSlVNbjlITnd6cVg3c1lJRWpVejdweVc2bnBIMG9jeVllNVhiT2x1SzVPdDBwQXg?oc=5",
+      "channel": "society",
+      "heat": 40,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-08T10:54:04.048Z"
     },
     {
-      "eventId": "event-crw6kv",
-      "title": "Zelensky comes to UK with 'stark warning' on Russia",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-07T21:50:47.892Z"
+      "eventId": "event-1nbdxar",
+      "title": "网友吐槽智驾收费一辆车卖两遍 车主抗拒付费模式",
+      "source": "Google News · 爆点",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54OURnNmpsYThveEhTUl9mNDNYdmIyUWFLb0pRZGRfSFNsUXFvanpjcl8tN21WNElaWWlaVnU2eFlCMm9UMzBBTG1nVXR3QWZ1bS1WSTl6akFla1JUNjJpeWJ4QTNXODI4bjNsZURlTzg?oc=5",
+      "channel": "society",
+      "heat": 40,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-08T10:54:04.048Z"
     },
     {
-      "eventId": "event-1wf1gyd",
-      "title": "One of last WW2 Navajo Code Talkers dies",
+      "eventId": "event-tjvhdw",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-08T10:54:04.048Z"
+    },
+    {
+      "eventId": "event-i4n5z9",
+      "title": "North Koreans told to use app to donate for warships",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-07T21:50:47.892Z"
+      "detectedAt": "2026-12-08T10:54:04.048Z"
     }
   ]
 }
