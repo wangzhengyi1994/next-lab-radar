@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-08T10:54:04.048Z",
+  "generatedAt": "2026-12-08T23:31:16.323Z",
   "alerts": [
     {
-      "eventId": "event-15s3f1x",
-      "title": "Breaking news: Humanity’s magnificent window into the universe, the Nancy Grace Roman Space Telescope, captured its very first cosmic vignettes.\n\nIt is expected to map millions of galaxies in the cosmos while also investigating the mysteries of dark matter. https://wapo.st/4jDs1eM",
-      "source": "Google News · Breaking",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeDJoS2hGYS02VjBJRkF4ZGthMDRkYkI4a1NydjRQcnctejlNcVJZcFpUS0lYMjJCdEVtREhpejEtQzJpX3pfRHNRNkJEY0FmWkJjNmxJeXZQZkV3SjFRQzIwMVJmaG4tcXIxQTAzTDAyQlpjcHgxX0pZcG5VbG5JaVRuRlM2TXBJbGF1c0pac0xDbVhod2lIQndMZ3NyMVd4TEV1emRvWGdJX3hyMW1tT0Z0dkdzNGpBd0xHbWFaTTdSMTVqZVFtdDZpNURHS1JUcWZjTENWZjUwSThm?oc=5",
-      "channel": "breaking",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-08T10:54:04.048Z"
+      "eventId": "event-pgsuux",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "channel": "ai-tech",
+      "heat": 54,
+      "confidence": 99,
+      "corroboration": 9,
+      "detectedAt": "2026-12-08T23:31:16.323Z"
     },
     {
-      "eventId": "event-1rmnxj",
-      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
-      "source": "Latent Space",
-      "sourceUrl": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "eventId": "event-fj6uz9",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "channel": "ai-tech",
+      "heat": 54,
+      "confidence": 99,
+      "corroboration": 9,
+      "detectedAt": "2026-12-08T23:31:16.323Z"
+    },
+    {
+      "eventId": "event-1tg0d0c",
+      "title": "Gemini Nano Banana 3 now available on AI Gateway",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+      "channel": "ai-tech",
+      "heat": 53,
+      "confidence": 99,
+      "corroboration": 9,
+      "detectedAt": "2026-12-08T23:31:16.323Z"
+    },
+    {
+      "eventId": "event-u6y0hy",
+      "title": "Nano Banana 3",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "channel": "ai-tech",
+      "heat": 51,
+      "confidence": 85,
+      "corroboration": 9,
+      "detectedAt": "2026-12-08T23:31:16.323Z"
+    },
+    {
+      "eventId": "event-13lktau",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
       "channel": "ai-tech",
       "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-08T10:54:04.048Z"
+      "confidence": 85,
+      "corroboration": 9,
+      "detectedAt": "2026-12-08T23:31:16.323Z"
     },
     {
-      "eventId": "event-oinsq3",
-      "title": "车企智驾要收费了冲上热搜 小鹏、蔚来等多家车企回应",
-      "source": "Google News · 社会",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKVHk3Z1pnWUVEUFNMeWFJclhJWXYwdTdMY2tGeHhSY2tvSlVNbjlITnd6cVg3c1lJRWpVejdweVc2bnBIMG9jeVllNVhiT2x1SzVPdDBwQXg?oc=5",
-      "channel": "society",
+      "eventId": "event-6uu9g4",
+      "title": "Google&#8217;s Nano Banana 3 adds layers to take on pro image editing",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "channel": "ai-tech",
       "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-08T10:54:04.048Z"
-    },
-    {
-      "eventId": "event-1nbdxar",
-      "title": "网友吐槽智驾收费一辆车卖两遍 车主抗拒付费模式",
-      "source": "Google News · 爆点",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54OURnNmpsYThveEhTUl9mNDNYdmIyUWFLb0pRZGRfSFNsUXFvanpjcl8tN21WNElaWWlaVnU2eFlCMm9UMzBBTG1nVXR3QWZ1bS1WSTl6akFla1JUNjJpeWJ4QTNXODI4bjNsZURlTzg?oc=5",
-      "channel": "society",
-      "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-08T10:54:04.048Z"
-    },
-    {
-      "eventId": "event-tjvhdw",
-      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-08T10:54:04.048Z"
-    },
-    {
-      "eventId": "event-i4n5z9",
-      "title": "North Koreans told to use app to donate for warships",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-08T10:54:04.048Z"
+      "confidence": 85,
+      "corroboration": 9,
+      "detectedAt": "2026-12-08T23:31:16.323Z"
     }
   ]
 }
