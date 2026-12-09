@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-08T23:31:16.323Z",
+  "generatedAt": "2026-12-09T11:14:54.477Z",
   "alerts": [
     {
-      "eventId": "event-pgsuux",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "channel": "ai-tech",
+      "eventId": "event-57599",
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
       "heat": 54,
-      "confidence": 99,
-      "corroboration": 9,
-      "detectedAt": "2026-12-08T23:31:16.323Z"
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-09T11:14:54.477Z"
     },
     {
-      "eventId": "event-fj6uz9",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "source": "Google DeepMind",
-      "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 99,
-      "corroboration": 9,
-      "detectedAt": "2026-12-08T23:31:16.323Z"
-    },
-    {
-      "eventId": "event-1tg0d0c",
-      "title": "Gemini Nano Banana 3 now available on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
-      "channel": "ai-tech",
-      "heat": 53,
-      "confidence": 99,
-      "corroboration": 9,
-      "detectedAt": "2026-12-08T23:31:16.323Z"
-    },
-    {
-      "eventId": "event-u6y0hy",
-      "title": "Nano Banana 3",
-      "source": "Hacker News",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "channel": "ai-tech",
-      "heat": 51,
-      "confidence": 85,
-      "corroboration": 9,
-      "detectedAt": "2026-12-08T23:31:16.323Z"
-    },
-    {
-      "eventId": "event-13lktau",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "channel": "ai-tech",
+      "eventId": "event-lqy52v",
+      "title": "“苹果糖”突然爆火，一天能卖几百杯！但别太“上头”……",
+      "source": "Google News · 爆点",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQmZ1VGFrTGVybjRBV3BkXzZ5Q1JpSzBoNFNJcmc4eWVhM0paRF85eFVhc21hVmdVS2M2a25pRDk1UDU3Z0JYRjc4VWxjQ2ptdWg5dmcxclA2TkVSUGhzRVJKOWFNOWhfck5qM0hTZmdEUWhPY3lPZks2aXM5WExaQ2EzZFI?oc=5",
+      "channel": "society",
       "heat": 40,
-      "confidence": 85,
-      "corroboration": 9,
-      "detectedAt": "2026-12-08T23:31:16.323Z"
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-09T11:14:54.477Z"
     },
     {
-      "eventId": "event-6uu9g4",
-      "title": "Google&#8217;s Nano Banana 3 adds layers to take on pro image editing",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "channel": "ai-tech",
+      "eventId": "event-16darwi",
+      "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给 150 万用户一堆跑不通的 AI 代码",
+      "source": "Google News · 娱乐",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zOGUzV3RBbVQzRVZENWRScGFOLXJkTEwwek5RTTVMSW0waWlfZmk3ZzFEMHd5dWNlYlF2VGgwR2pGc1N0WlJqck5nUHYzQVRxNTRMaG5tbFlRUQ?oc=5",
+      "channel": "people",
       "heat": 40,
-      "confidence": 85,
-      "corroboration": 9,
-      "detectedAt": "2026-12-08T23:31:16.323Z"
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-09T11:14:54.477Z"
+    },
+    {
+      "eventId": "event-1usajrk",
+      "title": "“苹果糖”突然走红网络，消费者争议不小，医生提醒：别太“上头”",
+      "source": "Google News · 社会",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRHZxMHRhWmlrTE15VnpNbkZPRkJNS1doc2x4N1pWMXMxeFFHMTNFaHV6OEdUUkJJWlRKWEdUYVcwNC0tRllXbWNBY2NkRThLckJIM0pSM2JmRExHSDNzZkZpX2x6bDAwMlJmRDlweEZYX21aaDZha04xU3pTcHY2WGowNlppQVdObEdKcQ?oc=5",
+      "channel": "society",
+      "heat": 40,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-09T11:14:54.477Z"
+    },
+    {
+      "eventId": "event-xotf5i",
+      "title": "三星堆票房遇冷：观众还没准备好为AI 电影买单|长安街知事|网易新闻|张书乐|AI 电影|AIGC|票房_新浪新闻",
+      "source": "Google News · 电影",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hQzY2OTVBMW1tWFlJaDB4WExpRUFUZU9PczZRQTRXcHFjXzJPQWpiLXhON3htRXowOFlFSXZjWXQtZWRPa2FxT0NPNDhpX0JOMjJiQkZERXhQbmJQM1ZJRXQ0dw?oc=5",
+      "channel": "society",
+      "heat": 40,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-09T11:14:54.477Z"
+    },
+    {
+      "eventId": "event-19qvxoj",
+      "title": "待播榜第一，热搜38 个，云初令还没播就藏不住了|虞书欣|云初令|热搜_新浪新闻",
+      "source": "Google News · 社会",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3eEwzY1k3bU5xdld3cUtkNUoyTlExa0g5T0lFYXZwd0EyWU5GX01PbnVVWUdpOGxSX01kdlppYVZBMWpsWDBXaUsteUExY0N3cDlpOHFNejhPaXJfYmxYSXY1RQ?oc=5",
+      "channel": "society",
+      "heat": 40,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-09T11:14:54.477Z"
     }
   ]
 }
