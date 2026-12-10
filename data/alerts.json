@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-09T11:14:54.477Z",
+  "generatedAt": "2026-12-10T02:57:33.298Z",
   "alerts": [
     {
-      "eventId": "event-57599",
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "eventId": "event-weffhc",
+      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+      "source": "MarkTechPost",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 11,
+      "detectedAt": "2026-12-10T02:57:33.298Z"
+    },
+    {
+      "eventId": "event-1nvt0ib",
+      "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+      "source": "MarkTechPost",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 85,
+      "corroboration": 11,
+      "detectedAt": "2026-12-10T02:57:33.298Z"
+    },
+    {
+      "eventId": "event-k4o6c4",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "source": "Latent Space",
+      "sourceUrl": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 85,
+      "corroboration": 11,
+      "detectedAt": "2026-12-10T02:57:33.298Z"
+    },
+    {
+      "eventId": "event-wn9psm",
+      "title": "The State of Production AI in 2026",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "channel": "ai-tech",
+      "heat": 53,
+      "confidence": 99,
+      "corroboration": 6,
+      "detectedAt": "2026-12-10T02:57:33.298Z"
+    },
+    {
+      "eventId": "event-157uohw",
+      "title": "Diana's 'revenge dress' sells for $5.8m at New York auction",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-09T11:14:54.477Z"
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-10T02:57:33.298Z"
     },
     {
-      "eventId": "event-lqy52v",
-      "title": "“苹果糖”突然爆火，一天能卖几百杯！但别太“上头”……",
-      "source": "Google News · 爆点",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQmZ1VGFrTGVybjRBV3BkXzZ5Q1JpSzBoNFNJcmc4eWVhM0paRF85eFVhc21hVmdVS2M2a25pRDk1UDU3Z0JYRjc4VWxjQ2ptdWg5dmcxclA2TkVSUGhzRVJKOWFNOWhfck5qM0hTZmdEUWhPY3lPZks2aXM5WExaQ2EzZFI?oc=5",
-      "channel": "society",
-      "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-09T11:14:54.477Z"
-    },
-    {
-      "eventId": "event-16darwi",
-      "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给 150 万用户一堆跑不通的 AI 代码",
-      "source": "Google News · 娱乐",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zOGUzV3RBbVQzRVZENWRScGFOLXJkTEwwek5RTTVMSW0waWlfZmk3ZzFEMHd5dWNlYlF2VGgwR2pGc1N0WlJqck5nUHYzQVRxNTRMaG5tbFlRUQ?oc=5",
-      "channel": "people",
-      "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-09T11:14:54.477Z"
-    },
-    {
-      "eventId": "event-1usajrk",
-      "title": "“苹果糖”突然走红网络，消费者争议不小，医生提醒：别太“上头”",
-      "source": "Google News · 社会",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRHZxMHRhWmlrTE15VnpNbkZPRkJNS1doc2x4N1pWMXMxeFFHMTNFaHV6OEdUUkJJWlRKWEdUYVcwNC0tRllXbWNBY2NkRThLckJIM0pSM2JmRExHSDNzZkZpX2x6bDAwMlJmRDlweEZYX21aaDZha04xU3pTcHY2WGowNlppQVdObEdKcQ?oc=5",
-      "channel": "society",
-      "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-09T11:14:54.477Z"
-    },
-    {
-      "eventId": "event-xotf5i",
-      "title": "三星堆票房遇冷：观众还没准备好为AI 电影买单|长安街知事|网易新闻|张书乐|AI 电影|AIGC|票房_新浪新闻",
-      "source": "Google News · 电影",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hQzY2OTVBMW1tWFlJaDB4WExpRUFUZU9PczZRQTRXcHFjXzJPQWpiLXhON3htRXowOFlFSXZjWXQtZWRPa2FxT0NPNDhpX0JOMjJiQkZERXhQbmJQM1ZJRXQ0dw?oc=5",
-      "channel": "society",
-      "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-09T11:14:54.477Z"
-    },
-    {
-      "eventId": "event-19qvxoj",
-      "title": "待播榜第一，热搜38 个，云初令还没播就藏不住了|虞书欣|云初令|热搜_新浪新闻",
-      "source": "Google News · 社会",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3eEwzY1k3bU5xdld3cUtkNUoyTlExa0g5T0lFYXZwd0EyWU5GX01PbnVVWUdpOGxSX01kdlppYVZBMWpsWDBXaUsteUExY0N3cDlpOHFNejhPaXJfYmxYSXY1RQ?oc=5",
-      "channel": "society",
-      "heat": 40,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-09T11:14:54.477Z"
+      "eventId": "event-1pv5qb0",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-10T02:57:33.298Z"
     }
   ]
 }
