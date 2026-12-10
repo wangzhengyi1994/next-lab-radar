@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-10T02:57:33.298Z",
+  "generatedAt": "2026-12-10T19:38:40.854Z",
   "alerts": [
     {
-      "eventId": "event-weffhc",
-      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-      "source": "MarkTechPost",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "eventId": "event-1xyq5qj",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
       "channel": "ai-tech",
       "heat": 40,
       "confidence": 85,
-      "corroboration": 11,
-      "detectedAt": "2026-12-10T02:57:33.298Z"
+      "corroboration": 10,
+      "detectedAt": "2026-12-10T19:38:40.854Z"
     },
     {
-      "eventId": "event-1nvt0ib",
-      "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-      "source": "MarkTechPost",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+      "eventId": "event-kjq6dh",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "channel": "ai-tech",
-      "heat": 39,
+      "heat": 40,
       "confidence": 85,
-      "corroboration": 11,
-      "detectedAt": "2026-12-10T02:57:33.298Z"
+      "corroboration": 10,
+      "detectedAt": "2026-12-10T19:38:40.854Z"
     },
     {
-      "eventId": "event-k4o6c4",
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "eventId": "event-j1dald",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 10,
+      "detectedAt": "2026-12-10T19:38:40.854Z"
+    },
+    {
+      "eventId": "event-460agj",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
       "source": "Latent Space",
-      "sourceUrl": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "sourceUrl": "https://latent.space/p/decision-models-security/",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 10,
+      "detectedAt": "2026-12-10T19:38:40.854Z"
+    },
+    {
+      "eventId": "event-1hfteq",
+      "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+      "source": "TLDR AI",
+      "sourceUrl": "https://tldr.tech/ai/2026-12-10",
       "channel": "ai-tech",
       "heat": 39,
       "confidence": 85,
-      "corroboration": 11,
-      "detectedAt": "2026-12-10T02:57:33.298Z"
+      "corroboration": 10,
+      "detectedAt": "2026-12-10T19:38:40.854Z"
     },
     {
-      "eventId": "event-wn9psm",
-      "title": "The State of Production AI in 2026",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "eventId": "event-5ra2qk",
+      "title": "What half a million people want from AI — Your thoughts on AI",
+      "source": "Anthropic",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVUNCaDZfTERaaUFwUXlibEYxaXF0dVNpeV9IUmRvMmRidElGQ2VXemN6MDRuUllzdmFvYUJXdHhkM1ltTWZVTzdoNHJacGFuSkdvTDh5Ylhyd1RPMnd2RXhrcU1kc2tyVUhjUjBR?oc=5",
       "channel": "ai-tech",
-      "heat": 53,
-      "confidence": 99,
-      "corroboration": 6,
-      "detectedAt": "2026-12-10T02:57:33.298Z"
-    },
-    {
-      "eventId": "event-157uohw",
-      "title": "Diana's 'revenge dress' sells for $5.8m at New York auction",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-10T02:57:33.298Z"
-    },
-    {
-      "eventId": "event-1pv5qb0",
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
       "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-10T02:57:33.298Z"
+      "confidence": 99,
+      "corroboration": 8,
+      "detectedAt": "2026-12-10T19:38:40.854Z"
     }
   ]
 }
