@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-10T19:38:40.854Z",
+  "generatedAt": "2026-12-11T14:59:31.709Z",
   "alerts": [
     {
-      "eventId": "event-1xyq5qj",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "eventId": "event-wo704p",
+      "title": "Inside Anthropic",
+      "source": "Anthropic",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
       "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 85,
+      "heat": 55,
+      "confidence": 99,
       "corroboration": 10,
-      "detectedAt": "2026-12-10T19:38:40.854Z"
+      "detectedAt": "2026-12-11T14:59:31.709Z"
     },
     {
-      "eventId": "event-kjq6dh",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "eventId": "event-1g4nr0v",
+      "title": "HappyWan and HappyWan Prime now available on AI Gateway",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway",
       "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 85,
+      "heat": 51,
+      "confidence": 99,
       "corroboration": 10,
-      "detectedAt": "2026-12-10T19:38:40.854Z"
+      "detectedAt": "2026-12-11T14:59:31.709Z"
     },
     {
-      "eventId": "event-j1dald",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 85,
-      "corroboration": 10,
-      "detectedAt": "2026-12-10T19:38:40.854Z"
-    },
-    {
-      "eventId": "event-460agj",
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "source": "Latent Space",
-      "sourceUrl": "https://latent.space/p/decision-models-security/",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 85,
-      "corroboration": 10,
-      "detectedAt": "2026-12-10T19:38:40.854Z"
-    },
-    {
-      "eventId": "event-1hfteq",
-      "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
-      "source": "TLDR AI",
-      "sourceUrl": "https://tldr.tech/ai/2026-12-10",
+      "eventId": "event-1hi7xqh",
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
       "channel": "ai-tech",
       "heat": 39,
       "confidence": 85,
       "corroboration": 10,
-      "detectedAt": "2026-12-10T19:38:40.854Z"
+      "detectedAt": "2026-12-11T14:59:31.709Z"
     },
     {
-      "eventId": "event-5ra2qk",
-      "title": "What half a million people want from AI — Your thoughts on AI",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVUNCaDZfTERaaUFwUXlibEYxaXF0dVNpeV9IUmRvMmRidElGQ2VXemN6MDRuUllzdmFvYUJXdHhkM1ltTWZVTzdoNHJacGFuSkdvTDh5Ylhyd1RPMnd2RXhrcU1kc2tyVUhjUjBR?oc=5",
+      "eventId": "event-wlb0mj",
+      "title": "Advice for new people in ML",
+      "source": "Interconnects",
+      "sourceUrl": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-11T14:59:31.709Z"
+    },
+    {
+      "eventId": "event-1ig6xac",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
       "heat": 55,
-      "confidence": 99,
-      "corroboration": 8,
-      "detectedAt": "2026-12-10T19:38:40.854Z"
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-11T14:59:31.709Z"
+    },
+    {
+      "eventId": "event-gg3ki1",
+      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-11T14:59:31.709Z"
     }
   ]
 }
