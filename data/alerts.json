@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-11T14:59:31.709Z",
+  "generatedAt": "2026-12-12T14:44:53.631Z",
   "alerts": [
     {
-      "eventId": "event-wo704p",
-      "title": "Inside Anthropic",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
-      "channel": "ai-tech",
-      "heat": 55,
-      "confidence": 99,
-      "corroboration": 10,
-      "detectedAt": "2026-12-11T14:59:31.709Z"
-    },
-    {
-      "eventId": "event-1g4nr0v",
-      "title": "HappyWan and HappyWan Prime now available on AI Gateway",
+      "eventId": "event-1u12kwb",
+      "title": "GPT-6.3 Astra now available on AI Gateway",
       "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway",
+      "sourceUrl": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
       "channel": "ai-tech",
       "heat": 51,
       "confidence": 99,
-      "corroboration": 10,
-      "detectedAt": "2026-12-11T14:59:31.709Z"
+      "corroboration": 9,
+      "detectedAt": "2026-12-12T14:44:53.631Z"
     },
     {
-      "eventId": "event-1hi7xqh",
-      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "eventId": "event-44vdc3",
+      "title": "Inside Anthropic \\ Episode 1",
+      "source": "Anthropic",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nM2lWZGJrSkhNdTh2MlVoc0pFZElGZmpxN2hGY3hqQjFpWGVjdk1pdFViMVhuSFRVeEw4c0E4Um1salBoWG9SS1NJMGdHWUtqWDJ5a2JYZ1JwdE5IUUJLS1Z5Nkk?oc=5",
       "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 85,
-      "corroboration": 10,
-      "detectedAt": "2026-12-11T14:59:31.709Z"
+      "heat": 53,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-12T14:44:53.631Z"
     },
     {
-      "eventId": "event-wlb0mj",
-      "title": "Advice for new people in ML",
-      "source": "Interconnects",
-      "sourceUrl": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "eventId": "event-16sxxa7",
+      "title": "GPT-6.3 Astra",
+      "source": "Hacker News",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "channel": "ai-tech",
-      "heat": 40,
+      "heat": 52,
       "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-11T14:59:31.709Z"
+      "detectedAt": "2026-12-12T14:44:53.631Z"
     },
     {
-      "eventId": "event-1ig6xac",
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-1npmq3y",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-11T14:59:31.709Z"
+      "detectedAt": "2026-12-12T14:44:53.631Z"
     },
     {
-      "eventId": "event-gg3ki1",
-      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-1lp2ioj",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-11T14:59:31.709Z"
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-12T14:44:53.631Z"
+    },
+    {
+      "eventId": "event-e2mm5f",
+      "title": "“苹果糖”突然爆火，有门店一分钟卖出300份！沪上阿姨、薛记炒货、鲍师傅、茶百道都在卖",
+      "source": "Google News · 爆点",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxM1FDRVVPQ3lBSFYzT2VXMlB0ZjFfRERmUUhad050cC1QbEJGbDVTUkN3cXp2M1JOSGhMZFZGNEhkOC00TXFBMDcyTmhTcnF2TS1OOEpwSi1vdnQxU25wLQ?oc=5",
+      "channel": "society",
+      "heat": 39,
+      "confidence": 78,
+      "corroboration": 2,
+      "detectedAt": "2026-12-12T14:44:53.631Z"
     }
   ]
 }
