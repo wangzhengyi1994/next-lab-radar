@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-12T14:44:53.631Z",
+  "generatedAt": "2026-12-13T13:23:59.168Z",
   "alerts": [
     {
-      "eventId": "event-1u12kwb",
-      "title": "GPT-6.3 Astra now available on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
-      "channel": "ai-tech",
-      "heat": 51,
-      "confidence": 99,
-      "corroboration": 9,
-      "detectedAt": "2026-12-12T14:44:53.631Z"
-    },
-    {
-      "eventId": "event-44vdc3",
-      "title": "Inside Anthropic \\ Episode 1",
+      "eventId": "event-rzqvz4",
+      "title": "Working with AI",
       "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nM2lWZGJrSkhNdTh2MlVoc0pFZElGZmpxN2hGY3hqQjFpWGVjdk1pdFViMVhuSFRVeEw4c0E4Um1salBoWG9SS1NJMGdHWUtqWDJ5a2JYZ1JwdE5IUUJLS1Z5Nkk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
       "channel": "ai-tech",
-      "heat": 53,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-12T14:44:53.631Z"
+      "heat": 34,
+      "confidence": 99,
+      "corroboration": 4,
+      "detectedAt": "2026-12-13T13:23:59.168Z"
     },
     {
-      "eventId": "event-16sxxa7",
-      "title": "GPT-6.3 Astra",
-      "source": "Hacker News",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-12T14:44:53.631Z"
-    },
-    {
-      "eventId": "event-1npmq3y",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-12T14:44:53.631Z"
-    },
-    {
-      "eventId": "event-1lp2ioj",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "eventId": "event-90il40",
+      "title": "Inside Serbian town of Baric after deadly factory blast",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-12T14:44:53.631Z"
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-13T13:23:59.168Z"
     },
     {
-      "eventId": "event-e2mm5f",
-      "title": "“苹果糖”突然爆火，有门店一分钟卖出300份！沪上阿姨、薛记炒货、鲍师傅、茶百道都在卖",
-      "source": "Google News · 爆点",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxM1FDRVVPQ3lBSFYzT2VXMlB0ZjFfRERmUUhad050cC1QbEJGbDVTUkN3cXp2M1JOSGhMZFZGNEhkOC00TXFBMDcyTmhTcnF2TS1OOEpwSi1vdnQxU25wLQ?oc=5",
-      "channel": "society",
-      "heat": 39,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-12T14:44:53.631Z"
+      "eventId": "event-yofatf",
+      "title": "What we know about the deadly Serbia factory blast",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-13T13:23:59.168Z"
+    },
+    {
+      "eventId": "event-1z9tan",
+      "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-13T13:23:59.168Z"
+    },
+    {
+      "eventId": "event-hxixu5",
+      "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-13T13:23:59.168Z"
+    },
+    {
+      "eventId": "event-qni371",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 51,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-13T13:23:59.168Z"
     }
   ]
 }
