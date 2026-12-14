@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-13T13:23:59.168Z",
+  "generatedAt": "2026-12-14T13:58:53.143Z",
   "alerts": [
     {
-      "eventId": "event-rzqvz4",
-      "title": "Working with AI",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
+      "eventId": "event-1w7khq1",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "channel": "ai-tech",
-      "heat": 34,
-      "confidence": 99,
-      "corroboration": 4,
-      "detectedAt": "2026-12-13T13:23:59.168Z"
+      "heat": 39,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-14T13:58:53.143Z"
     },
     {
-      "eventId": "event-90il40",
-      "title": "Inside Serbian town of Baric after deadly factory blast",
+      "eventId": "event-1hf5b0u",
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-14T13:58:53.143Z"
+    },
+    {
+      "eventId": "event-vbrgzu",
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-14T13:58:53.143Z"
+    },
+    {
+      "eventId": "event-1pw0dsh",
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-13T13:23:59.168Z"
+      "detectedAt": "2026-12-14T13:58:53.143Z"
     },
     {
-      "eventId": "event-yofatf",
-      "title": "What we know about the deadly Serbia factory blast",
+      "eventId": "event-oq47ah",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 54,
+      "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-13T13:23:59.168Z"
+      "detectedAt": "2026-12-14T13:58:53.143Z"
     },
     {
-      "eventId": "event-1z9tan",
-      "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-13T13:23:59.168Z"
-    },
-    {
-      "eventId": "event-hxixu5",
-      "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-13T13:23:59.168Z"
-    },
-    {
-      "eventId": "event-qni371",
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "eventId": "event-1vhuij8",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 51,
+      "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-13T13:23:59.168Z"
+      "detectedAt": "2026-12-14T13:58:53.143Z"
     }
   ]
 }
