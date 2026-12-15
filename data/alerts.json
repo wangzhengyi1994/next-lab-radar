@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-14T13:58:53.143Z",
+  "generatedAt": "2026-12-15T19:30:41.589Z",
   "alerts": [
     {
-      "eventId": "event-1w7khq1",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "source": "Simon Willison",
-      "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "eventId": "event-i7skxf",
+      "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
+      "source": "TLDR AI",
+      "sourceUrl": "https://tldr.tech/ai/2026-12-14",
+      "channel": "ai-tech",
+      "heat": 37,
+      "confidence": 85,
+      "corroboration": 10,
+      "detectedAt": "2026-12-15T19:30:41.589Z"
+    },
+    {
+      "eventId": "event-c1u4i",
+      "title": "Meet Skydive",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "channel": "ai-tech",
+      "heat": 53,
+      "confidence": 99,
+      "corroboration": 7,
+      "detectedAt": "2026-12-15T19:30:41.589Z"
+    },
+    {
+      "eventId": "event-1yf1oc5",
+      "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+      "source": "MarkTechPost",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
       "channel": "ai-tech",
       "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-14T13:58:53.143Z"
+      "confidence": 85,
+      "corroboration": 7,
+      "detectedAt": "2026-12-15T19:30:41.589Z"
     },
     {
-      "eventId": "event-1hf5b0u",
-      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-14T13:58:53.143Z"
+      "eventId": "event-1mk7vu7",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "source": "Latent Space",
+      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 85,
+      "corroboration": 7,
+      "detectedAt": "2026-12-15T19:30:41.589Z"
     },
     {
-      "eventId": "event-vbrgzu",
-      "title": "Scores killed as earthquake strikes mountainous Chinese region",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-14T13:58:53.143Z"
+      "eventId": "event-e9h07y",
+      "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+      "source": "TLDR AI",
+      "sourceUrl": "https://tldr.tech/ai/2026-12-15",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 85,
+      "corroboration": 7,
+      "detectedAt": "2026-12-15T19:30:41.589Z"
     },
     {
-      "eventId": "event-1pw0dsh",
-      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-14T13:58:53.143Z"
-    },
-    {
-      "eventId": "event-oq47ah",
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-14T13:58:53.143Z"
-    },
-    {
-      "eventId": "event-1vhuij8",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-14T13:58:53.143Z"
+      "eventId": "event-133tb20",
+      "title": "The Figma agent is now available in FigJam and Slides",
+      "source": "Figma",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EMjBIbVRaalowcjZBV0huejAxVlZ5dWZZUzBjSzhyelRUSEVSbTJZYWd5MFV5Rk1ZTGF6cnFPU05UQmJLVU80d2NKdmdxTklsS2o3M0RmWEZ6N09PbHZFaVFHbGlSbmQ3alZYdjd3Y1NYV3FybFhKMm15UFU?oc=5",
+      "channel": "ai-tech",
+      "heat": 33,
+      "confidence": 99,
+      "corroboration": 4,
+      "detectedAt": "2026-12-15T19:30:41.589Z"
     }
   ]
 }
