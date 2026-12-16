@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-16T11:43:37.938Z",
+  "generatedAt": "2026-12-16T21:01:38.936Z",
   "alerts": [
     {
-      "eventId": "event-o6tqlv",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "source": "Google DeepMind",
-      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "eventId": "event-1vnm3xs",
+      "title": "OpenAI&#039;s Skydive allegedly cheated at Minecraft the moment its human walked away",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
       "channel": "ai-tech",
-      "heat": 53,
-      "confidence": 99,
-      "corroboration": 11,
-      "detectedAt": "2026-12-16T11:43:37.938Z"
+      "heat": 39,
+      "confidence": 85,
+      "corroboration": 7,
+      "detectedAt": "2026-12-16T21:01:38.936Z"
     },
     {
-      "eventId": "event-100kcgy",
-      "title": "Gemini Decision 2 now available on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
-      "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 99,
-      "corroboration": 11,
-      "detectedAt": "2026-12-16T11:43:37.938Z"
-    },
-    {
-      "eventId": "event-1htzuqs",
-      "title": "Gemini’s computer use is now free on Mac",
+      "eventId": "event-fsrjwq",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
       "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "channel": "ai-tech",
       "heat": 39,
       "confidence": 85,
-      "corroboration": 11,
-      "detectedAt": "2026-12-16T11:43:37.938Z"
+      "corroboration": 7,
+      "detectedAt": "2026-12-16T21:01:38.936Z"
     },
     {
-      "eventId": "event-1f9xw3t",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "eventId": "event-1hvmq9i",
+      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+      "source": "MarkTechPost",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-16T21:01:38.936Z"
+    },
+    {
+      "eventId": "event-1319a7o",
+      "title": "Making data security an advantage in the AI era",
+      "source": "MIT Tech Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "channel": "ai-tech",
       "heat": 39,
-      "confidence": 85,
-      "corroboration": 11,
-      "detectedAt": "2026-12-16T11:43:37.938Z"
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-16T21:01:38.936Z"
     },
     {
-      "eventId": "event-ga5wd6",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "source": "Hacker News",
-      "sourceUrl": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "eventId": "event-ztox9q",
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "source": "HuggingFace Papers",
+      "sourceUrl": "https://huggingface.co/papers/2612.25078",
       "channel": "ai-tech",
-      "heat": 25,
-      "confidence": 85,
-      "corroboration": 11,
-      "detectedAt": "2026-12-16T11:43:37.938Z"
+      "heat": 30,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-16T21:01:38.936Z"
     },
     {
-      "eventId": "event-59b6kd",
-      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+      "eventId": "event-1hwlr50",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-16T11:43:37.938Z"
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-16T21:01:38.936Z"
     }
   ]
 }
