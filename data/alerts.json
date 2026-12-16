@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-15T19:30:41.589Z",
+  "generatedAt": "2026-12-16T11:43:37.938Z",
   "alerts": [
     {
-      "eventId": "event-i7skxf",
-      "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
-      "source": "TLDR AI",
-      "sourceUrl": "https://tldr.tech/ai/2026-12-14",
-      "channel": "ai-tech",
-      "heat": 37,
-      "confidence": 85,
-      "corroboration": 10,
-      "detectedAt": "2026-12-15T19:30:41.589Z"
-    },
-    {
-      "eventId": "event-c1u4i",
-      "title": "Meet Skydive",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "eventId": "event-o6tqlv",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "channel": "ai-tech",
       "heat": 53,
       "confidence": 99,
-      "corroboration": 7,
-      "detectedAt": "2026-12-15T19:30:41.589Z"
+      "corroboration": 11,
+      "detectedAt": "2026-12-16T11:43:37.938Z"
     },
     {
-      "eventId": "event-1yf1oc5",
-      "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-      "source": "MarkTechPost",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+      "eventId": "event-100kcgy",
+      "title": "Gemini Decision 2 now available on AI Gateway",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
       "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 85,
-      "corroboration": 7,
-      "detectedAt": "2026-12-15T19:30:41.589Z"
-    },
-    {
-      "eventId": "event-1mk7vu7",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "source": "Latent Space",
-      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 85,
-      "corroboration": 7,
-      "detectedAt": "2026-12-15T19:30:41.589Z"
-    },
-    {
-      "eventId": "event-e9h07y",
-      "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-      "source": "TLDR AI",
-      "sourceUrl": "https://tldr.tech/ai/2026-12-15",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 85,
-      "corroboration": 7,
-      "detectedAt": "2026-12-15T19:30:41.589Z"
-    },
-    {
-      "eventId": "event-133tb20",
-      "title": "The Figma agent is now available in FigJam and Slides",
-      "source": "Figma",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EMjBIbVRaalowcjZBV0huejAxVlZ5dWZZUzBjSzhyelRUSEVSbTJZYWd5MFV5Rk1ZTGF6cnFPU05UQmJLVU80d2NKdmdxTklsS2o3M0RmWEZ6N09PbHZFaVFHbGlSbmQ3alZYdjd3Y1NYV3FybFhKMm15UFU?oc=5",
-      "channel": "ai-tech",
-      "heat": 33,
+      "heat": 52,
       "confidence": 99,
-      "corroboration": 4,
-      "detectedAt": "2026-12-15T19:30:41.589Z"
+      "corroboration": 11,
+      "detectedAt": "2026-12-16T11:43:37.938Z"
+    },
+    {
+      "eventId": "event-1htzuqs",
+      "title": "Gemini’s computer use is now free on Mac",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 85,
+      "corroboration": 11,
+      "detectedAt": "2026-12-16T11:43:37.938Z"
+    },
+    {
+      "eventId": "event-1f9xw3t",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 85,
+      "corroboration": 11,
+      "detectedAt": "2026-12-16T11:43:37.938Z"
+    },
+    {
+      "eventId": "event-ga5wd6",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "source": "Hacker News",
+      "sourceUrl": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "channel": "ai-tech",
+      "heat": 25,
+      "confidence": 85,
+      "corroboration": 11,
+      "detectedAt": "2026-12-16T11:43:37.938Z"
+    },
+    {
+      "eventId": "event-59b6kd",
+      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-16T11:43:37.938Z"
     }
   ]
 }
