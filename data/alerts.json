@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-17T05:47:37.550Z",
+  "generatedAt": "2026-12-17T15:03:09.113Z",
   "alerts": [
     {
-      "eventId": "event-10t3cyn",
-      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.27098v1",
+      "eventId": "event-1kytl0v",
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 99,
-      "corroboration": 7,
-      "detectedAt": "2026-12-17T05:47:37.550Z"
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 6,
+      "detectedAt": "2026-12-17T15:03:09.113Z"
     },
     {
-      "eventId": "event-1087m9",
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-17T05:47:37.550Z"
-    },
-    {
-      "eventId": "event-pm6b8o",
-      "title": "Create studio-quality AI images and videos | AI at Meta",
-      "source": "Meta AI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51ZXNfTUFJTlRFLVpwUGM0WTM2ZlJVVEpmUzlCa0pFaU9RbHlxOE9JcWllMjNkb09ybHdhWkRSNC1RN0s4NjlWODRkRDAyZw?oc=5",
+      "eventId": "event-j4tx8",
+      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
       "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-17T05:47:37.550Z"
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 4,
+      "detectedAt": "2026-12-17T15:03:09.113Z"
     },
     {
-      "eventId": "event-4jchqi",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+      "eventId": "event-695lzm",
+      "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
       "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-17T05:47:37.550Z"
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 4,
+      "detectedAt": "2026-12-17T15:03:09.113Z"
     },
     {
-      "eventId": "event-ac6x63",
-      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+      "eventId": "event-g5u8v8",
+      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
       "source": "MarkTechPost",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
       "channel": "ai-tech",
       "heat": 40,
       "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-17T05:47:37.550Z"
+      "detectedAt": "2026-12-17T15:03:09.113Z"
     },
     {
-      "eventId": "event-fdk5lh",
-      "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-qdbfe2",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-17T05:47:37.550Z"
+      "detectedAt": "2026-12-17T15:03:09.113Z"
+    },
+    {
+      "eventId": "event-dznz9g",
+      "title": "Flu warning ahead of Christmas parties",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-17T15:03:09.113Z"
     }
   ]
 }
