@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-12-16T21:01:38.936Z",
+  "generatedAt": "2026-12-17T05:47:37.550Z",
   "alerts": [
     {
-      "eventId": "event-1vnm3xs",
-      "title": "OpenAI&#039;s Skydive allegedly cheated at Minecraft the moment its human walked away",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+      "eventId": "event-10t3cyn",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.27098v1",
       "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 85,
+      "heat": 54,
+      "confidence": 99,
       "corroboration": 7,
-      "detectedAt": "2026-12-16T21:01:38.936Z"
+      "detectedAt": "2026-12-17T05:47:37.550Z"
     },
     {
-      "eventId": "event-fsrjwq",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 85,
-      "corroboration": 7,
-      "detectedAt": "2026-12-16T21:01:38.936Z"
+      "eventId": "event-1087m9",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-17T05:47:37.550Z"
     },
     {
-      "eventId": "event-1hvmq9i",
-      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+      "eventId": "event-pm6b8o",
+      "title": "Create studio-quality AI images and videos | AI at Meta",
+      "source": "Meta AI",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51ZXNfTUFJTlRFLVpwUGM0WTM2ZlJVVEpmUzlCa0pFaU9RbHlxOE9JcWllMjNkb09ybHdhWkRSNC1RN0s4NjlWODRkRDAyZw?oc=5",
+      "channel": "ai-tech",
+      "heat": 54,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-17T05:47:37.550Z"
+    },
+    {
+      "eventId": "event-4jchqi",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+      "channel": "ai-tech",
+      "heat": 52,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-17T05:47:37.550Z"
+    },
+    {
+      "eventId": "event-ac6x63",
+      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
       "source": "MarkTechPost",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
       "channel": "ai-tech",
       "heat": 40,
       "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-16T21:01:38.936Z"
+      "detectedAt": "2026-12-17T05:47:37.550Z"
     },
     {
-      "eventId": "event-1319a7o",
-      "title": "Making data security an advantage in the AI era",
-      "source": "MIT Tech Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-16T21:01:38.936Z"
-    },
-    {
-      "eventId": "event-ztox9q",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "source": "HuggingFace Papers",
-      "sourceUrl": "https://huggingface.co/papers/2612.25078",
-      "channel": "ai-tech",
-      "heat": 30,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-16T21:01:38.936Z"
-    },
-    {
-      "eventId": "event-1hwlr50",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "eventId": "event-fdk5lh",
+      "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-16T21:01:38.936Z"
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-17T05:47:37.550Z"
     }
   ]
 }
