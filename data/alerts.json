@@ -1,60 +1,71 @@
 {
-  "generatedAt": "2026-12-18T05:17:05.626Z",
+  "generatedAt": "2026-12-18T14:59:38.701Z",
   "alerts": [
     {
-      "eventId": "event-1cpbbbr",
-      "title": "Mistral 5 Flash and Nano now available on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+      "eventId": "event-f6r6st",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
       "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 99,
-      "corroboration": 4,
-      "detectedAt": "2026-12-18T05:17:05.626Z"
-    },
-    {
-      "eventId": "event-14mblbb",
-      "title": "Mistral 5 Nano and Flash",
-      "source": "Hacker News",
-      "sourceUrl": "https://mistral.ai/news/mistral-5/",
-      "channel": "ai-tech",
-      "heat": 51,
+      "heat": 40,
       "confidence": 85,
-      "corroboration": 4,
-      "detectedAt": "2026-12-18T05:17:05.626Z"
+      "corroboration": 5,
+      "detectedAt": "2026-12-18T14:59:38.701Z"
     },
     {
-      "eventId": "event-120okjq",
-      "title": "Introducing Claude Conjectures",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+      "eventId": "event-1s21xbj",
+      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "source": "MarkTechPost",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
       "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-18T05:17:05.626Z"
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 5,
+      "detectedAt": "2026-12-18T14:59:38.701Z"
     },
     {
-      "eventId": "event-1x9nt6o",
-      "title": "Audited ZDR is now live on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "eventId": "event-6onrdt",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "source": "MarkTechPost",
+      "sourceUrl": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
       "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 96,
+      "heat": 40,
+      "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-18T05:17:05.626Z"
+      "detectedAt": "2026-12-18T14:59:38.701Z"
     },
     {
-      "eventId": "event-gvcrec",
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "eventId": "event-jpng3e",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/web-casa/divemakeup",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-18T14:59:38.701Z"
+    },
+    {
+      "eventId": "event-6095h6",
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 54,
+      "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-18T05:17:05.626Z"
+      "detectedAt": "2026-12-18T14:59:38.701Z"
+    },
+    {
+      "eventId": "event-rf28xq",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 51,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-18T14:59:38.701Z"
     }
   ]
 }
