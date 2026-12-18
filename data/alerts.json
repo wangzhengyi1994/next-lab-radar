@@ -1,71 +1,60 @@
 {
-  "generatedAt": "2026-12-17T15:03:09.113Z",
+  "generatedAt": "2026-12-18T05:17:05.626Z",
   "alerts": [
     {
-      "eventId": "event-1kytl0v",
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "eventId": "event-1cpbbbr",
+      "title": "Mistral 5 Flash and Nano now available on AI Gateway",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
       "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 85,
-      "corroboration": 6,
-      "detectedAt": "2026-12-17T15:03:09.113Z"
+      "heat": 52,
+      "confidence": 99,
+      "corroboration": 4,
+      "detectedAt": "2026-12-18T05:17:05.626Z"
     },
     {
-      "eventId": "event-j4tx8",
-      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+      "eventId": "event-14mblbb",
+      "title": "Mistral 5 Nano and Flash",
+      "source": "Hacker News",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
       "channel": "ai-tech",
-      "heat": 40,
+      "heat": 51,
       "confidence": 85,
       "corroboration": 4,
-      "detectedAt": "2026-12-17T15:03:09.113Z"
+      "detectedAt": "2026-12-18T05:17:05.626Z"
     },
     {
-      "eventId": "event-695lzm",
-      "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+      "eventId": "event-120okjq",
+      "title": "Introducing Claude Conjectures",
+      "source": "Anthropic",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
       "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 85,
-      "corroboration": 4,
-      "detectedAt": "2026-12-17T15:03:09.113Z"
-    },
-    {
-      "eventId": "event-g5u8v8",
-      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-      "source": "MarkTechPost",
-      "sourceUrl": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 82,
+      "heat": 54,
+      "confidence": 96,
       "corroboration": 3,
-      "detectedAt": "2026-12-17T15:03:09.113Z"
+      "detectedAt": "2026-12-18T05:17:05.626Z"
     },
     {
-      "eventId": "event-qdbfe2",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "eventId": "event-1x9nt6o",
+      "title": "Audited ZDR is now live on AI Gateway",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "channel": "ai-tech",
+      "heat": 54,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-18T05:17:05.626Z"
+    },
+    {
+      "eventId": "event-gvcrec",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 55,
+      "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-17T15:03:09.113Z"
-    },
-    {
-      "eventId": "event-dznz9g",
-      "title": "Flu warning ahead of Christmas parties",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-17T15:03:09.113Z"
+      "detectedAt": "2026-12-18T05:17:05.626Z"
     }
   ]
 }
