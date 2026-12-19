@@ -1,71 +1,38 @@
 {
-  "generatedAt": "2026-12-19T05:06:09.838Z",
+  "generatedAt": "2026-12-19T14:07:08.476Z",
   "alerts": [
     {
-      "eventId": "event-x4t5ea",
-      "title": "Mathematical proof discovery with Gemini",
-      "source": "Google Research",
-      "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 99,
-      "corroboration": 12,
-      "detectedAt": "2026-12-19T05:06:09.838Z"
-    },
-    {
-      "eventId": "event-yfhwll",
-      "title": "Gemini Helium now available on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
-      "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 99,
-      "corroboration": 12,
-      "detectedAt": "2026-12-19T05:06:09.838Z"
-    },
-    {
-      "eventId": "event-89bfex",
-      "title": "Seedance 2.6 now available on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
-      "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 99,
-      "corroboration": 12,
-      "detectedAt": "2026-12-19T05:06:09.838Z"
-    },
-    {
-      "eventId": "event-zipmp9",
-      "title": "Gemini Helium",
-      "source": "Hacker News",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "channel": "ai-tech",
-      "heat": 51,
-      "confidence": 85,
-      "corroboration": 12,
-      "detectedAt": "2026-12-19T05:06:09.838Z"
-    },
-    {
-      "eventId": "event-1akr1u8",
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "eventId": "event-1qs96vd",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "source": "Latent Space",
+      "sourceUrl": "https://latent.space/p/ainews-gpt-live-1-2/",
       "channel": "ai-tech",
       "heat": 39,
       "confidence": 85,
-      "corroboration": 12,
-      "detectedAt": "2026-12-19T05:06:09.838Z"
+      "corroboration": 10,
+      "detectedAt": "2026-12-19T14:07:08.476Z"
     },
     {
-      "eventId": "event-19tkqih",
-      "title": "Disrupting a deceptive recruitment operation",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+      "eventId": "event-m1bti5",
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
       "channel": "ai-tech",
-      "heat": 48,
-      "confidence": 99,
-      "corroboration": 7,
-      "detectedAt": "2026-12-19T05:06:09.838Z"
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 8,
+      "detectedAt": "2026-12-19T14:07:08.476Z"
+    },
+    {
+      "eventId": "event-1k147mm",
+      "title": "Three dead in Londonderry house fire",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-19T14:07:08.476Z"
     }
   ]
 }
