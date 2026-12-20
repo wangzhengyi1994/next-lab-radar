@@ -1,71 +1,49 @@
 {
-  "generatedAt": "2026-12-20T04:55:36.323Z",
+  "generatedAt": "2026-12-20T14:31:03.572Z",
   "alerts": [
     {
-      "eventId": "event-1wg8fjo",
-      "title": "Muse Glimmer 1.5 now available on AI Gateway",
-      "source": "Vercel",
-      "sourceUrl": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "eventId": "event-mbr40a",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
       "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-20T04:55:36.323Z"
-    },
-    {
-      "eventId": "event-4ai3io",
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "channel": "ai-tech",
-      "heat": 39,
+      "heat": 40,
       "confidence": 82,
       "corroboration": 3,
-      "detectedAt": "2026-12-20T04:55:36.323Z"
+      "detectedAt": "2026-12-20T14:31:03.572Z"
     },
     {
-      "eventId": "event-zbfm5o",
-      "title": "Serbia seeks international help to investigate factory explosion",
+      "eventId": "event-yz8y3e",
+      "title": "Jordan executes three men over deadly church shooting",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-20T04:55:36.323Z"
+      "detectedAt": "2026-12-20T14:31:03.572Z"
     },
     {
-      "eventId": "event-1k38t3c",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "eventId": "event-1xlwqlv",
+      "title": "Two men held after British man's death in Pakistan",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-20T04:55:36.323Z"
-    },
-    {
-      "eventId": "event-129fbjy",
-      "title": "“薛记炒货被韩国人包围了”冲上热搜，不少来中国的韩国游客争相购买，纷纷晒出红薯条：推荐红薯的那位，祝你发财，吃得停不下来",
-      "source": "Google News · 社会",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmt3YmdrU1JxWmhDeHkzYjRDWkdTcnFORUoyTV9Wd1dTYzdRWFBzLUI1WDM0QWFnY3JhSE1IeUJ0V2ZMSEl4OHlidkhETjNNd2NsZTV5R01wMWdPX1NtOHFNM0NuT0R4MnEtenJ5N2pHdWpvMm52ejd5d21rT3ViVkl4VU8?oc=5",
-      "channel": "society",
-      "heat": 39,
-      "confidence": 78,
-      "corroboration": 2,
-      "detectedAt": "2026-12-20T04:55:36.323Z"
-    },
-    {
-      "eventId": "event-ixk8kr",
-      "title": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-20T04:55:36.323Z"
+      "detectedAt": "2026-12-20T14:31:03.572Z"
+    },
+    {
+      "eventId": "event-m5i4d6",
+      "title": "Seven arrested after teenager injured in suspected shooting",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-20T14:31:03.572Z"
     }
   ]
 }
