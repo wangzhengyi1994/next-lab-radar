@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-20T14:31:03.572Z",
+  "generatedAt": "2026-12-21T05:33:53.102Z",
   "alerts": [
     {
-      "eventId": "event-mbr40a",
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-20T14:31:03.572Z"
-    },
-    {
-      "eventId": "event-yz8y3e",
-      "title": "Jordan executes three men over deadly church shooting",
+      "eventId": "event-p4xrni",
+      "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-20T14:31:03.572Z"
+      "detectedAt": "2026-12-21T05:33:53.102Z"
     },
     {
-      "eventId": "event-1xlwqlv",
-      "title": "Two men held after British man's death in Pakistan",
+      "eventId": "event-1b9he0a",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-20T14:31:03.572Z"
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-21T05:33:53.102Z"
     },
     {
-      "eventId": "event-m5i4d6",
-      "title": "Seven arrested after teenager injured in suspected shooting",
+      "eventId": "event-1khbvmn",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 55,
+      "heat": 54,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-21T05:33:53.102Z"
+    },
+    {
+      "eventId": "event-1dw6g4i",
+      "title": "Safety warning issued two years before Glasgow carnival ride accident",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-20T14:31:03.572Z"
+      "detectedAt": "2026-12-21T05:33:53.102Z"
     }
   ]
 }
