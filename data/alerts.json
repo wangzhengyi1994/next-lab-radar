@@ -1,49 +1,71 @@
 {
-  "generatedAt": "2026-12-21T05:33:53.102Z",
+  "generatedAt": "2026-12-21T17:53:33.549Z",
   "alerts": [
     {
-      "eventId": "event-p4xrni",
-      "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+      "eventId": "event-4x0wvm",
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/voyager",
+      "channel": "ai-tech",
+      "heat": 55,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-21T17:53:33.549Z"
+    },
+    {
+      "eventId": "event-tnteiz",
+      "title": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
+      "source": "TLDR AI",
+      "sourceUrl": "https://tldr.tech/ai/2026-12-21",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-21T17:53:33.549Z"
+    },
+    {
+      "eventId": "event-nhjclj",
+      "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
       "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-21T17:53:33.549Z"
+    },
+    {
+      "eventId": "event-tbrqje",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "source": "BBC World",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-21T05:33:53.102Z"
-    },
-    {
-      "eventId": "event-1b9he0a",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-21T05:33:53.102Z"
-    },
-    {
-      "eventId": "event-1khbvmn",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-21T05:33:53.102Z"
-    },
-    {
-      "eventId": "event-1dw6g4i",
-      "title": "Safety warning issued two years before Glasgow carnival ride accident",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-21T05:33:53.102Z"
+      "detectedAt": "2026-12-21T17:53:33.549Z"
+    },
+    {
+      "eventId": "event-1v26t2p",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-21T17:53:33.549Z"
+    },
+    {
+      "eventId": "event-dwqvaq",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-21T17:53:33.549Z"
     }
   ]
 }
