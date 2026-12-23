@@ -1,71 +1,27 @@
 {
-  "generatedAt": "2026-12-22T15:51:17.071Z",
+  "generatedAt": "2026-12-23T05:57:03.715Z",
   "alerts": [
     {
-      "eventId": "event-1mu3ro6",
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "eventId": "event-vas9ft",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "source": "Vercel",
+      "sourceUrl": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
       "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-22T15:51:17.071Z"
+      "heat": 54,
+      "confidence": 99,
+      "corroboration": 4,
+      "detectedAt": "2026-12-23T05:57:03.715Z"
     },
     {
-      "eventId": "event-1360kze",
-      "title": "Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-22T15:51:17.071Z"
-    },
-    {
-      "eventId": "event-1d4rb2a",
-      "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
-      "source": "TLDR AI",
-      "sourceUrl": "https://tldr.tech/ai/2026-12-22",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-22T15:51:17.071Z"
-    },
-    {
-      "eventId": "event-1j4arxk",
-      "title": "Judges to deliver verdict in trial over Maradona's death",
+      "eventId": "event-ygbc82",
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-22T15:51:17.071Z"
-    },
-    {
-      "eventId": "event-3gkvc8",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-22T15:51:17.071Z"
-    },
-    {
-      "eventId": "event-1avt799",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-22T15:51:17.071Z"
+      "detectedAt": "2026-12-23T05:57:03.715Z"
     }
   ]
 }
