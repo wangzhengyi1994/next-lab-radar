@@ -89391,7 +89391,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 18,
     "firstSeen": "2026-11-12T07:06:52.127Z",
     "fetchedAt": null,
     "radarChannel": "ai-tech",
@@ -204580,7 +204580,7 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 9450,
+    "engagement": 9473,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,

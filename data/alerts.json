@@ -1,71 +1,60 @@
 {
-  "generatedAt": "2026-12-24T05:59:14.912Z",
+  "generatedAt": "2026-12-24T15:41:33.385Z",
   "alerts": [
     {
-      "eventId": "event-6pqfku",
-      "title": "A Sonnet for Another Machine",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 99,
-      "corroboration": 5,
-      "detectedAt": "2026-12-24T05:59:14.912Z"
-    },
-    {
-      "eventId": "event-16oq6qv",
-      "title": "US and China agree to extend trade truce by six months",
+      "eventId": "event-zlc33j",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 96,
       "corroboration": 3,
-      "detectedAt": "2026-12-24T05:59:14.912Z"
+      "detectedAt": "2026-12-24T15:41:33.385Z"
     },
     {
-      "eventId": "event-xispqs",
-      "title": "Anthropic&#039;s \"shadow company\" of AI agents shows just how weird the future of work could get",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-24T05:59:14.912Z"
-    },
-    {
-      "eventId": "event-y39p2l",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-24T05:59:14.912Z"
-    },
-    {
-      "eventId": "event-1qt7w10",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "eventId": "event-1r2f7nj",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-24T05:59:14.912Z"
+      "detectedAt": "2026-12-24T15:41:33.385Z"
     },
     {
-      "eventId": "event-1p42dl0",
-      "title": "Who died in 2026? Notable deaths of the year",
+      "eventId": "event-1ak4iqy",
+      "title": "UK could see one of its warmest Christmas Days on record",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-24T15:41:33.385Z"
+    },
+    {
+      "eventId": "event-1u6kzdv",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-24T15:41:33.385Z"
+    },
+    {
+      "eventId": "event-6kg1vs",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-24T05:59:14.912Z"
+      "detectedAt": "2026-12-24T15:41:33.385Z"
     }
   ]
 }
