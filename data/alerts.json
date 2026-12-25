@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-24T15:41:33.385Z",
+  "generatedAt": "2026-12-25T05:56:22.662Z",
   "alerts": [
     {
-      "eventId": "event-zlc33j",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-24T15:41:33.385Z"
+      "eventId": "event-1nku0s1",
+      "title": "cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.41309v1",
+      "channel": "ai-tech",
+      "heat": 54,
+      "confidence": 99,
+      "corroboration": 4,
+      "detectedAt": "2026-12-25T05:56:22.662Z"
     },
     {
-      "eventId": "event-1r2f7nj",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "eventId": "event-iymakg",
+      "title": "Storms bring flight chaos and flood warnings to US",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-24T15:41:33.385Z"
+      "detectedAt": "2026-12-25T05:56:22.662Z"
     },
     {
-      "eventId": "event-1ak4iqy",
-      "title": "UK could see one of its warmest Christmas Days on record",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-24T15:41:33.385Z"
-    },
-    {
-      "eventId": "event-1u6kzdv",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "eventId": "event-1i40r84",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-24T15:41:33.385Z"
-    },
-    {
-      "eventId": "event-6kg1vs",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-24T15:41:33.385Z"
+      "detectedAt": "2026-12-25T05:56:22.662Z"
+    },
+    {
+      "eventId": "event-1p7zqbt",
+      "title": "Warning for festive swims as large waves and high tides forecast",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-25T05:56:22.662Z"
+    },
+    {
+      "eventId": "event-19ht8ai",
+      "title": "Man arrested over teenager's stab death in Eltham",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-25T05:56:22.662Z"
     }
   ]
 }
