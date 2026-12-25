@@ -1,60 +1,38 @@
 {
-  "generatedAt": "2026-12-25T05:56:22.662Z",
+  "generatedAt": "2026-12-25T15:42:04.756Z",
   "alerts": [
     {
-      "eventId": "event-1nku0s1",
-      "title": "cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.41309v1",
-      "channel": "ai-tech",
-      "heat": 54,
-      "confidence": 99,
-      "corroboration": 4,
-      "detectedAt": "2026-12-25T05:56:22.662Z"
+      "eventId": "event-l9nmkl",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-25T15:42:04.756Z"
     },
     {
-      "eventId": "event-iymakg",
-      "title": "Storms bring flight chaos and flood warnings to US",
+      "eventId": "event-6d0sjk",
+      "title": "Over five thousand customers without power in Watsonville",
+      "source": "Google News · Breaking",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbjBONnJ2UHBnM001dFR4dmtGNVBoeUJNc0hBb3BpbElYek5JQWhZR0w3NEdYS1dGQldvbWlJQ21lNEZUclAzZzQyZUhLbmg2MXhYVGc3MUJwTjBmOFZlRHdFaWwzbmZEWFpXWGFUWFNabU1NX0xldTVLMHFuRE9YWUd6TzVHeVV3cVJSc3l4U3QwY01NUjdJLXBkWQ?oc=5",
+      "channel": "breaking",
+      "heat": 40,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-25T15:42:04.756Z"
+    },
+    {
+      "eventId": "event-19bfqse",
+      "title": "China warns of global economic chaos over US chip law",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-25T05:56:22.662Z"
-    },
-    {
-      "eventId": "event-1i40r84",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-25T05:56:22.662Z"
-    },
-    {
-      "eventId": "event-1p7zqbt",
-      "title": "Warning for festive swims as large waves and high tides forecast",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-25T05:56:22.662Z"
-    },
-    {
-      "eventId": "event-19ht8ai",
-      "title": "Man arrested over teenager's stab death in Eltham",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-25T05:56:22.662Z"
+      "detectedAt": "2026-12-25T15:42:04.756Z"
     }
   ]
 }
