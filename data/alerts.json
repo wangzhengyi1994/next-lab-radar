@@ -1,38 +1,49 @@
 {
-  "generatedAt": "2026-12-25T15:42:04.756Z",
+  "generatedAt": "2026-12-26T05:49:05.324Z",
   "alerts": [
     {
-      "eventId": "event-l9nmkl",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "eventId": "event-75qfcq",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-25T15:42:04.756Z"
-    },
-    {
-      "eventId": "event-6d0sjk",
-      "title": "Over five thousand customers without power in Watsonville",
-      "source": "Google News · Breaking",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbjBONnJ2UHBnM001dFR4dmtGNVBoeUJNc0hBb3BpbElYek5JQWhZR0w3NEdYS1dGQldvbWlJQ21lNEZUclAzZzQyZUhLbmg2MXhYVGc3MUJwTjBmOFZlRHdFaWwzbmZEWFpXWGFUWFNabU1NX0xldTVLMHFuRE9YWUd6TzVHeVV3cVJSc3l4U3QwY01NUjdJLXBkWQ?oc=5",
-      "channel": "breaking",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-25T15:42:04.756Z"
-    },
-    {
-      "eventId": "event-19bfqse",
-      "title": "China warns of global economic chaos over US chip law",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-25T15:42:04.756Z"
+      "detectedAt": "2026-12-26T05:49:05.324Z"
+    },
+    {
+      "eventId": "event-gsvkrm",
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-26T05:49:05.324Z"
+    },
+    {
+      "eventId": "event-1xdwspa",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-26T05:49:05.324Z"
+    },
+    {
+      "eventId": "event-1ixdpzm",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-26T05:49:05.324Z"
     }
   ]
 }

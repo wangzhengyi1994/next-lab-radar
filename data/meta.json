@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-25T15:42:04.857Z",
+  "fetchedAt": "2026-12-26T05:49:05.449Z",
   "count": 970,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 120,
+    "hackernews": 118,
     "rss:bbc-top": 20,
     "rss:bbc-world": 20,
     "rss:world-breaking": 20,
     "rss:china-society": 20,
     "rss:people-watch": 20,
     "rss:entertainment-watch": 20,
-    "rss:viral-watch": 20,
+    "rss:viral-watch": 15,
     "rss:film-watch": 20,
-    "rss:consumer-watch": 7,
+    "rss:consumer-watch": 10,
     "rss:openai": 20,
     "rss:anthropic": 20,
     "rss:meta-ai": 20,
@@ -31,7 +31,7 @@
     "rss:msr": 10,
     "rss:aws-ml": 20,
     "rss:figma": 20,
-    "rss:vercel": 5,
+    "rss:vercel": 6,
     "rss:github-blog": 4,
     "rss:webflow": 0,
     "rss:codrops": 4,
@@ -47,7 +47,7 @@
     "rss:semianalysis": 10,
     "rss:smol-ainews": 20,
     "rss:tldr-ai": 20,
-    "rss:simonwillison": 7,
+    "rss:simonwillison": 9,
     "rss:lilianweng": 20,
     "rss:raschka": 20,
     "rss:thegradient": 12,
@@ -61,14 +61,13 @@
     "rss:xinzhiyuan": 20,
     "rss:geekpark": 16,
     "rss:36kr": 0,
-    "rss:infoq": 12,
+    "rss:infoq": 11,
     "rss:sspai": 3,
-    "rss:ithome": 4,
+    "rss:ithome": 7,
     "arxiv": 20
   },
   "errors": {
     "rss:webflow": "fetch failed",
-    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/",
-    "validator": "dropped 1 malformed item(s)"
+    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
   }
 }
