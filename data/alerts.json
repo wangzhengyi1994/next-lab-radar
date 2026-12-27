@@ -1,38 +1,60 @@
 {
-  "generatedAt": "2026-12-26T14:53:19.906Z",
+  "generatedAt": "2026-12-27T05:40:22.024Z",
   "alerts": [
     {
-      "eventId": "event-13iy05d",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "eventId": "event-13f8tqr",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-26T14:53:19.906Z"
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-27T05:40:22.024Z"
     },
     {
-      "eventId": "event-tzny05",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "eventId": "event-1nk0p95",
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-26T14:53:19.906Z"
+      "detectedAt": "2026-12-27T05:40:22.024Z"
     },
     {
-      "eventId": "event-rms46h",
-      "title": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
+      "eventId": "event-6b09w9",
+      "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 49,
+      "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-26T14:53:19.906Z"
+      "detectedAt": "2026-12-27T05:40:22.024Z"
+    },
+    {
+      "eventId": "event-1v2ylpv",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 53,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-27T05:40:22.024Z"
+    },
+    {
+      "eventId": "event-2zilmb",
+      "title": "Was a Warwick man last in England executed for witchcraft?",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmj44xpd44y1o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 45,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-27T05:40:22.024Z"
     }
   ]
 }
