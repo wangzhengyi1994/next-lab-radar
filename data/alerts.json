@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-28T06:20:59.827Z",
+  "generatedAt": "2026-12-28T18:59:19.349Z",
   "alerts": [
     {
-      "eventId": "event-3p377d",
-      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-28T06:20:59.827Z"
-    },
-    {
-      "eventId": "event-yz1o6t",
-      "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-1bv84aj",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-28T06:20:59.827Z"
+      "detectedAt": "2026-12-28T18:59:19.349Z"
+    },
+    {
+      "eventId": "event-670oh6",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 53,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-28T18:59:19.349Z"
     }
   ]
 }
