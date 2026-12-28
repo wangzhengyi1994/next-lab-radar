@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-27T15:18:41.150Z",
-  "count": 951,
+  "fetchedAt": "2026-12-28T06:20:59.828Z",
+  "count": 927,
   "sources": {
     "hf-papers": 50,
     "github": 80,
     "hackernews": 118,
     "rss:bbc-top": 20,
     "rss:bbc-world": 20,
-    "rss:world-breaking": 20,
+    "rss:world-breaking": 0,
     "rss:china-society": 20,
     "rss:people-watch": 20,
     "rss:entertainment-watch": 20,
-    "rss:viral-watch": 4,
+    "rss:viral-watch": 7,
     "rss:film-watch": 20,
     "rss:consumer-watch": 0,
     "rss:openai": 20,
@@ -62,11 +62,12 @@
     "rss:geekpark": 15,
     "rss:36kr": 0,
     "rss:infoq": 14,
-    "rss:sspai": 4,
-    "rss:ithome": 3,
+    "rss:sspai": 3,
+    "rss:ithome": 5,
     "arxiv": 20
   },
   "errors": {
+    "rss:world-breaking": "HTTP 429 Too Many Requests <- https://news.google.com/rss/search?q=%22breaking+news%22+when%3A1d&hl=en-US&gl=US&ceid=US:en",
     "rss:webflow": "fetch failed",
     "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
   }

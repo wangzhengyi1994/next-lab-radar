@@ -1,60 +1,27 @@
 {
-  "generatedAt": "2026-12-27T15:18:41.149Z",
+  "generatedAt": "2026-12-28T06:20:59.827Z",
   "alerts": [
     {
-      "eventId": "event-56vlws",
-      "title": "- Anthropic",
-      "source": "Anthropic",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
-      "channel": "ai-tech",
-      "heat": 55,
-      "confidence": 99,
-      "corroboration": 5,
-      "detectedAt": "2026-12-27T15:18:41.149Z"
-    },
-    {
-      "eventId": "event-1oif673",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "eventId": "event-3p377d",
+      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-27T15:18:41.149Z"
-    },
-    {
-      "eventId": "event-1skgulj",
-      "title": "Man in his 30s dies after Christmas Eve house fire",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-27T15:18:41.149Z"
+      "detectedAt": "2026-12-28T06:20:59.827Z"
     },
     {
-      "eventId": "event-97p8n1",
-      "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+      "eventId": "event-yz1o6t",
+      "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 55,
+      "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-27T15:18:41.149Z"
-    },
-    {
-      "eventId": "event-l23zpc",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 52,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-27T15:18:41.149Z"
+      "detectedAt": "2026-12-28T06:20:59.827Z"
     }
   ]
 }
