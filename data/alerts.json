@@ -1,49 +1,71 @@
 {
-  "generatedAt": "2026-12-29T07:01:45.999Z",
+  "generatedAt": "2026-12-29T16:31:20.739Z",
   "alerts": [
     {
-      "eventId": "event-1l8u1r2",
-      "title": "Time to DeClaude",
-      "source": "Hacker News",
-      "sourceUrl": "https://de-claude.net/",
+      "eventId": "event-1wavsq8",
+      "title": "The Worst Hacks of 2026",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/the-worst-hacks-of-2026/",
       "channel": "ai-tech",
-      "heat": 52,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-29T07:01:45.999Z"
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 4,
+      "detectedAt": "2026-12-29T16:31:20.739Z"
     },
     {
-      "eventId": "event-176rxbq",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "eventId": "event-19tfd4r",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-29T07:01:45.999Z"
-    },
-    {
-      "eventId": "event-18xn312",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-29T07:01:45.999Z"
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-29T16:31:20.739Z"
     },
     {
-      "eventId": "event-1j29oje",
-      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+      "eventId": "event-6nw9qq",
+      "title": "Anthropic apologizes for secretly collecting Claude users&#039; device data and says it&#039;s deleting it",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-29T16:31:20.739Z"
+    },
+    {
+      "eventId": "event-ptbva5",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-29T16:31:20.739Z"
+    },
+    {
+      "eventId": "event-1vjw12q",
+      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-29T07:01:45.999Z"
+      "detectedAt": "2026-12-29T16:31:20.739Z"
+    },
+    {
+      "eventId": "event-1kldfk6",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-29T16:31:20.739Z"
     }
   ]
 }
