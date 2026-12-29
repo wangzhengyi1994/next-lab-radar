@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T18:59:19.351Z",
-  "count": 951,
+  "fetchedAt": "2026-12-29T07:01:46.001Z",
+  "count": 948,
   "sources": {
     "hf-papers": 50,
     "github": 80,
@@ -13,7 +13,7 @@
     "rss:entertainment-watch": 20,
     "rss:viral-watch": 8,
     "rss:film-watch": 20,
-    "rss:consumer-watch": 2,
+    "rss:consumer-watch": 0,
     "rss:openai": 20,
     "rss:anthropic": 20,
     "rss:meta-ai": 20,
@@ -61,13 +61,15 @@
     "rss:xinzhiyuan": 20,
     "rss:geekpark": 15,
     "rss:36kr": 0,
-    "rss:infoq": 13,
+    "rss:infoq": 8,
     "rss:sspai": 3,
-    "rss:ithome": 6,
+    "rss:ithome": 8,
     "arxiv": 20
   },
   "errors": {
+    "rss:consumer-watch": "HTTP 429 Too Many Requests <- https://news.google.com/rss/search?q=%E6%B6%88%E8%B4%B9%E7%83%AD%E7%82%B9+OR+%E6%97%85%E6%B8%B8%E7%83%AD%E6%90%9C+OR+%E9%A3%9F%E5%93%81%E4%BA%89%E8%AE%AE+OR+%E6%89%8B%E6%",
     "rss:webflow": "fetch failed",
-    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
+    "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/",
+    "validator": "dropped 1 malformed item(s)"
   }
 }

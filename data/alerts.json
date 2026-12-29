@@ -1,27 +1,49 @@
 {
-  "generatedAt": "2026-12-28T18:59:19.349Z",
+  "generatedAt": "2026-12-29T07:01:45.999Z",
   "alerts": [
     {
-      "eventId": "event-1bv84aj",
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-28T18:59:19.349Z"
+      "eventId": "event-1l8u1r2",
+      "title": "Time to DeClaude",
+      "source": "Hacker News",
+      "sourceUrl": "https://de-claude.net/",
+      "channel": "ai-tech",
+      "heat": 52,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-29T07:01:45.999Z"
     },
     {
-      "eventId": "event-670oh6",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-176rxbq",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 53,
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-29T07:01:45.999Z"
+    },
+    {
+      "eventId": "event-18xn312",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 54,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-29T07:01:45.999Z"
+    },
+    {
+      "eventId": "event-1j29oje",
+      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-28T18:59:19.349Z"
+      "detectedAt": "2026-12-29T07:01:45.999Z"
     }
   ]
 }
