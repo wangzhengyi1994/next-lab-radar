@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-30T06:16:15.670Z",
+  "generatedAt": "2026-12-30T16:04:36.395Z",
   "alerts": [
     {
-      "eventId": "event-11k5vu",
-      "title": "2026 Interconnects year in review",
-      "source": "Interconnects",
-      "sourceUrl": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
-      "channel": "ai-tech",
-      "heat": 39,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-30T06:16:15.670Z"
-    },
-    {
-      "eventId": "event-8f76ec",
-      "title": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
+      "eventId": "event-m61jcd",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-30T06:16:15.670Z"
+      "detectedAt": "2026-12-30T16:04:36.395Z"
     },
     {
-      "eventId": "event-rid02s",
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "eventId": "event-16h9vmr",
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-30T06:16:15.670Z"
+      "detectedAt": "2026-12-30T16:04:36.395Z"
     },
     {
-      "eventId": "event-13cileo",
-      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "eventId": "event-1sqphdi",
+      "title": "Corsican crime figure shot dead in French Riviera",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-30T06:16:15.670Z"
+      "detectedAt": "2026-12-30T16:04:36.395Z"
     },
     {
-      "eventId": "event-d8euhk",
-      "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+      "eventId": "event-1p36wf0",
+      "title": "Resident investigated after eight killed in German building collapse",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-30T16:04:36.395Z"
+    },
+    {
+      "eventId": "event-sa9cd8",
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-30T06:16:15.670Z"
+      "detectedAt": "2026-12-30T16:04:36.395Z"
     }
   ]
 }
