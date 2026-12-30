@@ -1,71 +1,60 @@
 {
-  "generatedAt": "2026-12-29T16:31:20.739Z",
+  "generatedAt": "2026-12-30T06:16:15.670Z",
   "alerts": [
     {
-      "eventId": "event-1wavsq8",
-      "title": "The Worst Hacks of 2026",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "eventId": "event-11k5vu",
+      "title": "2026 Interconnects year in review",
+      "source": "Interconnects",
+      "sourceUrl": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
       "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 85,
-      "corroboration": 4,
-      "detectedAt": "2026-12-29T16:31:20.739Z"
+      "heat": 39,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-30T06:16:15.670Z"
     },
     {
-      "eventId": "event-19tfd4r",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "eventId": "event-8f76ec",
+      "title": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 92,
+      "corroboration": 2,
+      "detectedAt": "2026-12-30T06:16:15.670Z"
+    },
+    {
+      "eventId": "event-rid02s",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-30T06:16:15.670Z"
+    },
+    {
+      "eventId": "event-13cileo",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2026-12-30T06:16:15.670Z"
+    },
+    {
+      "eventId": "event-d8euhk",
+      "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 54,
-      "confidence": 96,
-      "corroboration": 3,
-      "detectedAt": "2026-12-29T16:31:20.739Z"
-    },
-    {
-      "eventId": "event-6nw9qq",
-      "title": "Anthropic apologizes for secretly collecting Claude users&#039; device data and says it&#039;s deleting it",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-29T16:31:20.739Z"
-    },
-    {
-      "eventId": "event-ptbva5",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-29T16:31:20.739Z"
-    },
-    {
-      "eventId": "event-1vjw12q",
-      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-29T16:31:20.739Z"
-    },
-    {
-      "eventId": "event-1kldfk6",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-29T16:31:20.739Z"
+      "detectedAt": "2026-12-30T06:16:15.670Z"
     }
   ]
 }
