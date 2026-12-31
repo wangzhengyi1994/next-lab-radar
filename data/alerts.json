@@ -1,60 +1,38 @@
 {
-  "generatedAt": "2026-12-30T16:04:36.395Z",
+  "generatedAt": "2026-12-31T06:14:16.005Z",
   "alerts": [
     {
-      "eventId": "event-m61jcd",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "eventId": "event-74aczv",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2026-12-30T16:04:36.395Z"
+      "confidence": 96,
+      "corroboration": 3,
+      "detectedAt": "2026-12-31T06:14:16.005Z"
     },
     {
-      "eventId": "event-16h9vmr",
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-30T16:04:36.395Z"
+      "eventId": "event-nlfr6z",
+      "title": "Request Your Claude Data",
+      "source": "Hacker News",
+      "sourceUrl": "https://declauding.org/",
+      "channel": "ai-tech",
+      "heat": 39,
+      "confidence": 82,
+      "corroboration": 3,
+      "detectedAt": "2026-12-31T06:14:16.005Z"
     },
     {
-      "eventId": "event-1sqphdi",
-      "title": "Corsican crime figure shot dead in French Riviera",
+      "eventId": "event-1qp8w9o",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 55,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-30T16:04:36.395Z"
-    },
-    {
-      "eventId": "event-1p36wf0",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-30T16:04:36.395Z"
-    },
-    {
-      "eventId": "event-sa9cd8",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 88,
-      "corroboration": 1,
-      "detectedAt": "2026-12-30T16:04:36.395Z"
+      "detectedAt": "2026-12-31T06:14:16.005Z"
     }
   ]
 }
