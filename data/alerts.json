@@ -1,38 +1,60 @@
 {
-  "generatedAt": "2027-01-01T06:48:09.355Z",
+  "generatedAt": "2027-01-01T16:39:49.725Z",
   "alerts": [
     {
-      "eventId": "event-gz732t",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "eventId": "event-ljslm0",
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "source": "The Decoder",
+      "sourceUrl": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "channel": "ai-tech",
+      "heat": 40,
+      "confidence": 85,
+      "corroboration": 4,
+      "detectedAt": "2027-01-01T16:39:49.725Z"
+    },
+    {
+      "eventId": "event-g7mfgw",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2027-01-01T06:48:09.355Z"
+      "detectedAt": "2027-01-01T16:39:49.725Z"
     },
     {
-      "eventId": "event-1paftxf",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "eventId": "event-pyy7oe",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "channel": "breaking",
-      "heat": 54,
-      "confidence": 92,
-      "corroboration": 2,
-      "detectedAt": "2027-01-01T06:48:09.355Z"
-    },
-    {
-      "eventId": "event-vmnakn",
-      "title": "Two arrested after man dies in Slough triple stabbing",
-      "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2027-01-01T06:48:09.355Z"
+      "detectedAt": "2027-01-01T16:39:49.725Z"
+    },
+    {
+      "eventId": "event-16cen6v",
+      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2027-01-01T16:39:49.725Z"
+    },
+    {
+      "eventId": "event-f00pa4",
+      "title": "Teen dies after car carrying seven people crashes",
+      "source": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
+      "channel": "breaking",
+      "heat": 55,
+      "confidence": 88,
+      "corroboration": 1,
+      "detectedAt": "2027-01-01T16:39:49.725Z"
     }
   ]
 }
