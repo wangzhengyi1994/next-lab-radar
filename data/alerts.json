@@ -1,71 +1,38 @@
 {
-  "generatedAt": "2026-12-31T16:23:09.439Z",
+  "generatedAt": "2027-01-01T06:48:09.355Z",
   "alerts": [
     {
-      "eventId": "event-1xkz11e",
-      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-      "source": "The Decoder",
-      "sourceUrl": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-31T16:23:09.439Z"
-    },
-    {
-      "eventId": "event-d1y1fv",
-      "title": "2026’s biggest power play",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "channel": "ai-tech",
-      "heat": 40,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-31T16:23:09.439Z"
-    },
-    {
-      "eventId": "event-1q25hsp",
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "source": "Hacker News",
-      "sourceUrl": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "channel": "ai-tech",
-      "heat": 28,
-      "confidence": 82,
-      "corroboration": 3,
-      "detectedAt": "2026-12-31T16:23:09.439Z"
-    },
-    {
-      "eventId": "event-194zi1r",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "eventId": "event-gz732t",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-31T16:23:09.439Z"
+      "detectedAt": "2027-01-01T06:48:09.355Z"
     },
     {
-      "eventId": "event-h7is0m",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "eventId": "event-1paftxf",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
-      "heat": 55,
+      "heat": 54,
       "confidence": 92,
       "corroboration": 2,
-      "detectedAt": "2026-12-31T16:23:09.439Z"
+      "detectedAt": "2027-01-01T06:48:09.355Z"
     },
     {
-      "eventId": "event-1hzud6g",
-      "title": "Mother found dead at Dulwich home helped women flee violence, family say",
+      "eventId": "event-vmnakn",
+      "title": "Two arrested after man dies in Slough triple stabbing",
       "source": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
       "channel": "breaking",
       "heat": 55,
       "confidence": 88,
       "corroboration": 1,
-      "detectedAt": "2026-12-31T16:23:09.439Z"
+      "detectedAt": "2027-01-01T06:48:09.355Z"
     }
   ]
 }
